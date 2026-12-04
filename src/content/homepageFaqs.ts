@@ -23,18 +23,28 @@ export const homepageFaqs = [
   },
   {
     q: "What kinds of images can it organize?",
-    a: "Galoria is positioned for screenshots, camera photos, people shots, receipts, documents and scans, product images, wallpapers, memes, travel photos, food, pets, and design assets.",
+    a: `Galoria discovers image files with formats including ${product.supportedFileTypes.Images.join(", ")}. Discovery does not guarantee that every decoder or visual-analysis step can read every file. Review the proposed categories and destinations for your screenshots, camera photos and other image folders.`,
+  },
+  {
+    q: "Will Galoria categorize every image correctly?",
+    a: "No. Galoria uses filename, folder context, metadata, dimensions and local visual signals when available. Visual analysis is bounded, so ambiguous images can need manual review. Inspect each proposed destination and choose Move or Keep before applying changes.",
   },
   {
     q: "Does it work without internet?",
-    a: "Image analysis and organization run locally. Internet access is still needed to download and activate the app.",
+    a: "Image analysis and organization run locally. Internet access is needed for purchase, download, license activation and periodic license validation; local processing does not mean the license never needs to connect.",
   },
   {
     q: "How do I install it?",
-    a: "Open Download for Windows on this page, complete checkout, and use the Galoria installer supplied through the official purchase flow. Start with a copied or noncritical image folder and review the proposed result before applying changes.",
+    a: "Use the official purchase links on this page and follow the download and license instructions for your order. Start with a copied or noncritical image folder, inspect destinations and choose which images move. Ask support if download or activation instructions are missing.",
   },
   {
     q: "What happens if it does not work on my device?",
     a: `Check the installation and troubleshooting pages, then contact ${site.supportEmail} with your Windows version, downloaded filename, and exact error message if the problem continues.`,
   },
+];
+
+export const homepageHelpLinks = [
+  { href: "/docs/supported-file-types/", label: "Supported formats and analysis limits" },
+  { href: "/docs/how-it-works/", label: "Review workflow" },
+  { href: "/docs/privacy/", label: "Local processing and licensing" },
 ];

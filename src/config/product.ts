@@ -25,7 +25,7 @@ export const product = {
       "Windows 10 or Windows 11",
       "Local access to the folders you choose to scan",
       "Enough free disk space for moved image files",
-      "Internet access for license activation; image analysis and planning run locally",
+      "Internet access for license activation and periodic license validation; image analysis and planning run locally",
     ],
   },
   claims: [

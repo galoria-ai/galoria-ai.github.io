@@ -21,7 +21,7 @@ const OUTPUT_DIR = path.resolve("public");
 const SOCIAL_IMAGE_PATH = "/social-preview.png";
 const SOCIAL_IMAGE_URL = `${SITE_URL}${SOCIAL_IMAGE_PATH}`;
 const UPDATED_AT = "2026-09-08";
-const HOMEPAGE_UPDATED_AT = "2026-11-28";
+const HOMEPAGE_UPDATED_AT = "2026-12-04";
 
 interface SupportPage {
   route: string;
@@ -1041,12 +1041,13 @@ function writeLlmsTxt(): void {
 - Canonical website: ${SITE_URL}/
 - Product category: Local AI photo organizer for Windows
 - Supported platforms: ${product.platforms.supported.join(", ")}
-- Current lifetime price: USD ${product.price.amount.toFixed(2)}
+- Current one-time price: USD ${product.price.amount.toFixed(2)}
 - Official purchase page: ${product.checkoutUrl}
 - Publisher: Computora AI (https://computoraai.com/)
 - Official GitHub organization: https://github.com/galoria-ai
 - Support: ${site.supportEmail}
 - Privacy model: Image analysis and organization run locally without uploading the image library to a cloud organizer.
+- Connectivity: Purchase, download, license activation and periodic license validation need internet access; file analysis remains local.
 - Safety model: Users review proposed image categories and destinations before applying moves; Galoria never deletes photos automatically.
 
 ## Core pages
