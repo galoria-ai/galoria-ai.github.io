@@ -13,3 +13,13 @@ Thumbs.db
 
 # Isolated local SEO verification builds
 /.seo-check-*/
+
+# Local security audit 2026-12-01: private state and internal artifacts
+!.env.*.example
+!.env.sample
+/DEPLOYMENT-*.json
+/SEO-LIVE-*.json
+/SEO-POSTDEPLOY-*.json
+/SEO-GEO-*.md
+/BUYER-QUESTION-*.md
+/FOLDER-OUTPUT-*.md
