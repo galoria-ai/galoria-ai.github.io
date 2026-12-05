@@ -23,3 +23,13 @@ Thumbs.db
 /SEO-GEO-*.md
 /BUYER-QUESTION-*.md
 /FOLDER-OUTPUT-*.md
+
+# Keep internal notes out of static publication roots.
+/public/marketing/
+/public/operations/
+/public/private/
+/public/internal/
+/docs/marketing/
+/docs/operations/
+/docs/private/
+/docs/internal/
