@@ -1,136 +1,55 @@
-# Galoria AI — Offline AI Photo Organizer for Windows
+# Galoria AI — Local AI Photo Organizer for Windows
 
-Galoria AI is a privacy-first **AI photo organizer for Windows 10 and Windows 11**. It categorizes screenshots, camera photos, memes, receipts, scans, wallpapers, and mixed image folders locally, then lets users review every proposed move before applying changes.
+**By [Computora AI](https://computoraai.com/).** Galoria AI helps organize photos, screenshots and other supported image files into ordinary Windows folders. It proposes categories locally and lets you review destinations and decide which images to move.
 
-**Official website:** [galoriaai.com](https://galoriaai.com)
+[Official website](https://galoriaai.com/) · [Buy Galoria AI](https://computora.gumroad.com/l/galoria) · [Installation guide](https://galoriaai.com/docs/install/)
 
-This repository contains the React and TypeScript marketing website for Galoria, including product pages, documentation, photo-organization guides, comparisons, and statically generated SEO landing pages.
+![Galoria AI folder-selection screen](https://galoriaai.com/evidence/galoria-folder-step.png)
 
-## What Galoria Does
+The existing screenshot shows folder selection. See the product guide for the review workflow and output examples.
 
-Galoria helps users organize photos on Windows without uploading their image library to a cloud organizer.
+## Product facts
 
-- Discovers JPG, JPEG, PNG, WEBP, GIF, BMP, TIFF, HEIC, and HEIF images
-- Analyzes filenames, folder context, metadata, EXIF data, dimensions, transparency, animation, and hashes locally
-- Can use optional local BLIP image captioning for ambiguous images when the bundled model is available
-- Suggests fixed photo categories for screenshots, camera photos, receipts, scans, design assets, and other common images
-- Lets users reassign images, exclude items, and rename destination folders before applying a plan
-- Shows exact destinations and naming conflicts before images move
-- Preserves original filenames unless safe collision handling requires a suffix
-- Keeps local history and supports undo for the latest organization operation
-- Never deletes photos automatically
-
-The desktop workflow requires license activation.
-
-## How the AI Photo Organizer Works
-
-1. Select an image folder such as Pictures, Downloads, Screenshots, or Camera Roll.
-2. Let Galoria analyze supported image files locally.
-3. Review suggested categories, exclusions, folder names, and destination paths.
-4. Reassign ambiguous photos or exclude anything that should stay in place.
-5. Confirm only the image moves you want to apply.
-
-## Supported Image Formats
-
-| Image type | Extensions |
+| Item | Details |
 | --- | --- |
-| Photos and graphics | JPG, JPEG, PNG, WEBP, BMP, TIFF |
-| Animated images | GIF, animated WEBP |
-| Apple and mobile photos | HEIC, HEIF |
+| Category | AI photo organizer and image-folder organization software |
+| Operating systems | Windows 10 and Windows 11 |
+| Current Windows release | 0.2.0 |
+| Price | US$14.99 one-time individual purchase; confirm current terms at checkout |
+| Licensing | Commercial software requiring license activation |
+| Publisher | Computora AI |
 
-Galoria is intended for screenshots, camera photos, people shots, receipts, scanned documents, product images, wallpapers, memes, travel photos, food photos, pet photos, and design assets.
+## Organize photos and screenshots into useful folders
 
-## Private, Local Photo Organization
+- Propose categories for mixed photo, screenshot and image folders.
+- Review suggested categories and destination paths before applying changes.
+- Reassign images, adjust destination folder names and keep selected images in place.
+- Move approved images into physical folders accessible through File Explorer.
 
-Galoria analyzes supported image files on the Windows device. Photos do not need to leave the computer for categorization, preview, or organization. Internet access is needed to download and activate the app, while image analysis and planning run locally.
+Galoria is useful for screenshot collections, camera-roll exports, scanned receipts and mixed project images. Local analysis can make mistakes; review the proposed categories before applying a plan. Common formats include JPG, JPEG, PNG and WEBP; check the [supported-image guide](https://galoriaai.com/docs/supported-file-types/) for the complete list and format limitations.
 
-Every proposed organization plan remains editable before files move. Galoria provides a destination preview, avoids automatic deletion, preserves filenames where possible, and keeps a local history for the latest-operation undo workflow.
+## How to use Galoria
 
-## Website SEO Features
+1. Select the image folder you want to organize.
+2. Analyze the supported images locally.
+3. Review categories, destinations and Move/Keep choices.
+4. Apply the image moves you approve.
 
-The website combines a React interface with crawlable static content for people searching for private photo-management tools.
+Keep a separate backup before bulk organization. Local history and recovery have limits; organization is not a backup service.
 
-- Search-focused pages for AI photo organization, automatic photo sorting, screenshot cleanup, and offline image management
-- Static HTML generation for product, feature, documentation, category, comparison, and guide routes
-- Unique titles, meta descriptions, canonical URLs, and social metadata
-- Schema.org structured data for the website, organization, software application, articles, breadcrumbs, and FAQs
-- Automatically generated `sitemap.xml`, `robots.txt`, and `llms.txt`
-- A build-time SEO audit that detects missing or inconsistent metadata
+## Local processing and privacy
 
-## Technology Stack
+Selected images are analyzed locally rather than uploaded to a cloud photo organizer. Internet access is required for download, license activation and periodic license validation. See [Galoria privacy details](https://galoriaai.com/docs/privacy/).
 
-- React 18 and TypeScript
-- Vite
-- Tailwind CSS and shadcn/ui
-- Radix UI
-- React Router
-- Framer Motion
-- Vitest and Testing Library
+## Product guides and support
 
-## Local Development
+- [AI photo organizer overview](https://galoriaai.com/ai-photo-organizer/)
+- [How Galoria works](https://galoriaai.com/docs/how-it-works/)
+- Support: [support@computoraai.com](mailto:support@computoraai.com)
+- Also by Computora AI: [Foldora AI](https://foldoraai.com/) for mixed files and renaming, and [Cleanora AI](https://cleanoraai.com/) for metadata-based Windows folder cleanup.
 
-### Requirements
+## Ownership
 
-- Node.js
-- npm
+Galoria AI is a proprietary commercial product. This public repository hosts its website and product information; it is not an open-source release of the desktop application. © 2026 Computora AI. All rights reserved for original Computora AI content; third-party components retain their respective rights. Product use is governed by the applicable purchase and license terms.
 
-### Install and run
-
-```powershell
-git clone https://github.com/galoria-ai/galoria-ai.github.io.git
-cd galoria-ai.github.io
-npm install
-npm run dev
-```
-
-Open the local URL printed by Vite.
-
-## Available Commands
-
-| Command | Purpose |
-| --- | --- |
-| `npm run dev` | Start the Vite development server |
-| `npm run test` | Run the Vitest test suite |
-| `npm run lint` | Check the codebase with ESLint |
-| `npm run seo:check` | Generate and audit static SEO pages |
-| `npm run build` | Run SEO generation and create the production build |
-| `npm run preview` | Preview the production build locally |
-| `npm run deploy` | Build and prepare a repository-hosted `docs/` deployment |
-
-The production site is written to `dist/`.
-
-## Project Structure
-
-```text
-src/
-├── components/       # Homepage and shared UI components
-├── config/           # Product name, domain, platform, and download settings
-├── content/          # Feature, documentation, category, FAQ, and SEO content
-├── lib/              # SEO, analytics, and shared utilities
-└── pages/             # Homepage and reusable content-page layouts
-scripts/               # Static-page generation, SEO audit, and deployment scripts
-public/                # Generated crawlable pages and public assets
-docs/                  # Repository-hosted production output
-```
-
-## Production Deployment
-
-Deploy the contents of `dist/` to a static host configured for `https://galoriaai.com`. The host should serve `index.html` as the fallback for client-side routes.
-
-For a repository-hosted `docs/` deployment:
-
-```powershell
-npm run deploy
-```
-
-Commit and publish the generated `docs/` directory from the branch configured for static hosting.
-
-## Current Release
-
-Galoria 0.2.0 is available for Windows 10 and Windows 11 through the official purchase flow on [galoriaai.com](https://galoriaai.com). Open **Download for Windows**, complete checkout with a supported payment option, and follow the download instructions supplied with the purchase.
-
-Use only a Galoria-labeled Windows package obtained through the official product flow. Internet access is required for license activation; image analysis and planning run locally. For setup or purchase-delivery help, contact [support@computoraai.com](mailto:support@computoraai.com).
-
-## License
-
-No open-source license is currently declared in this repository. All rights are reserved unless a license is added.
+Product and pricing information checked on 5 December 2026. Consult the official website and checkout for current details.
