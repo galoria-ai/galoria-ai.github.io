@@ -95,7 +95,7 @@ function absoluteUrl(route = ""): string {
 
 function cleanGeneratedDirectories(): void {
   for (const entry of fs.readdirSync(OUTPUT_DIR, { withFileTypes: true })) {
-    if (entry.isDirectory() && entry.name !== "evidence" && entry.name !== "tools") {
+    if (entry.isDirectory() && entry.name !== "evidence" && entry.name !== "tools" && entry.name !== "legal") {
       fs.rmSync(path.join(OUTPUT_DIR, entry.name), {
         recursive: true,
         force: true,
@@ -513,7 +513,7 @@ function renderPageHeader(downloadHref: string, downloadLabel: string): string {
 }
 
 function renderPageFooter(): string {
-  return `<footer><div class="container"><div class="footer-inner"><a class="brand" href="/"><img src="/icon-192.png" alt="" width="32" height="32">Galoria AI</a><a class="publisher" href="https://computoraai.com/">By Computora AI</a><div class="footer-links"><a href="/#download">Download</a><a href="/#features">Features</a><a href="/category/photos/">Photo guides</a><a href="/category/screenshots/">Screenshot guides</a><a href="/category/windows/">Windows guides</a><a href="/category/privacy/">Privacy guides</a><a href="/docs/install/">Install</a><a href="/docs/how-it-works/">How it works</a><a href="/docs/supported-file-types/">Supported types</a><a href="/docs/privacy/">Privacy</a><a href="/docs/troubleshooting/">Support</a><a href="https://computoraai.com/">Computora AI</a><a href="https://foldoraai.com/">Foldora AI</a><a href="https://cleanoraai.com/">Cleanora AI</a></div></div><p class="copyright">Copyright ${new Date().getFullYear()} Galoria AI. All rights reserved.</p></div><button type="button" data-galoria-privacy-open style="display:block;margin:12px auto 0;background:none;border:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline">Privacy settings</button></footer>`;
+  return `<footer><div class="container"><div class="footer-inner"><a class="brand" href="/"><img src="/icon-192.png" alt="" width="32" height="32">Galoria AI</a><a class="publisher" href="https://computoraai.com/">By Computora AI</a><div class="footer-links"><a href="/#download">Download</a><a href="/#features">Features</a><a href="/category/photos/">Photo guides</a><a href="/category/screenshots/">Screenshot guides</a><a href="/category/windows/">Windows guides</a><a href="/category/privacy/">Privacy guides</a><a href="/docs/install/">Install</a><a href="/docs/how-it-works/">How it works</a><a href="/docs/supported-file-types/">Supported types</a><a href="/docs/privacy/">Privacy details</a><a href="/legal/licensing/">Licensing policy</a> &middot; <a href="/legal/refunds/">Refund Policy</a><a href="/docs/troubleshooting/">Support</a><a href="https://computoraai.com/">Computora AI</a><a href="https://foldoraai.com/">Foldora AI</a><a href="https://cleanoraai.com/">Cleanora AI</a></div></div><p class="copyright">Copyright ${new Date().getFullYear()} Galoria AI. All rights reserved.</p></div><button type="button" data-galoria-privacy-open style="display:block;margin:12px auto 0;background:none;border:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline">Privacy settings</button></footer>`;
 }
 
 function relatedTitle(route: string): string {
