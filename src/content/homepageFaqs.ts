@@ -2,6 +2,10 @@ import { product, site } from "@/config/product";
 
 export const homepageFaqs = [
   {
+    q: "How does Galoria organize pictures with AI?",
+    a: "Galoria is an AI photo organizer for Windows. Choose a folder and it suggests categories for your photos and screenshots automatically. Check the preview, then choose which pictures move into those folders.",
+  },
+  {
     q: "Does Galoria upload my photos?",
     a: "No. Galoria's organization workflow analyzes supported image files locally on your computer instead of uploading them to a cloud organizer.",
   },

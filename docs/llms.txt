@@ -1,6 +1,6 @@
 # Galoria AI
 
-> Galoria is a Windows-only AI photo organizer that categorizes image files locally. Users can review proposed destinations before applying moves. Verified supported systems: Windows 10, Windows 11.
+> Galoria is an AI photo organizer and automatic photo organizer for Windows. It suggests category folders for photos and screenshots, with a preview before you choose what moves. Image analysis runs on your computer.
 
 ## Official product facts
 

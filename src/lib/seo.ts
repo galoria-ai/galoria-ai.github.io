@@ -8,7 +8,7 @@ export interface FaqItem {
 export const homepageMetadata = {
   title: "AI Photo Organizer for Windows | Galoria AI",
   description:
-    "Galoria organizes screenshots, camera photos, and mixed image folders on Windows with local analysis, exact destination previews, and undo.",
+    "Organize pictures with AI on Windows. Galoria sorts photos and screenshots into clear folders, with a preview before you choose what moves.",
 };
 
 export function organizationSchema() {
@@ -64,8 +64,7 @@ export function softwareApplicationSchema() {
     url: `${site.url}/`,
     applicationCategory: "UtilitiesApplication",
     operatingSystem: product.platforms.supported.join(", "),
-    description:
-      "Galoria helps Windows users scan cluttered image folders locally, review exact destinations, and apply approved file moves with a local audit trail.",
+    description: homepageMetadata.description,
     featureList: product.claims,
     offers: {
       "@type": "Offer",

@@ -1034,7 +1034,7 @@ function writeLlmsTxt(): void {
 
   const content = `# Galoria AI
 
-> Galoria is a ${product.platforms.positioning} that categorizes image files locally. Users can review proposed destinations before applying moves. Verified supported systems: ${product.platforms.supported.join(", ")}.
+> Galoria is an AI photo organizer and automatic photo organizer for Windows. It suggests category folders for photos and screenshots, with a preview before you choose what moves. Image analysis runs on your computer.
 
 ## Official product facts
 
