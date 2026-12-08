@@ -48,7 +48,7 @@ const PricingSection = () => {
         </div>
 
         <div className="mx-auto mt-12 grid max-w-5xl gap-6 lg:grid-cols-[0.9fr_1.1fr]">
-          <div className="rounded-xl border border-primary/30 bg-card p-8">
+          <div className="purchase-panel rounded-xl border border-primary/30 bg-card p-8">
             <div className="text-sm font-semibold uppercase tracking-wide text-primary">
               {product.price.label}
             </div>
@@ -64,10 +64,11 @@ const PricingSection = () => {
               Lifetime license. No subscription.
             </p>
             <p className="mt-4 text-sm text-muted-foreground">
-              Your license key will be delivered instantly by email after successful payment.
+              License key emailed instantly after successful payment.
             </p>
 
-            <div className="mt-8 flex flex-col gap-3">
+            <p className="purchase-tax">Prices in USD. Any applicable tax is shown before you pay.</p>
+            <div className="purchase-options mt-8 flex flex-col gap-3">
               <PaddleCheckoutButton />
               {paddlePrimaryVisible && <PaymentMethods />}
               {!paddlePrimaryVisible && <a
@@ -102,18 +103,20 @@ const PricingSection = () => {
                 <span aria-hidden="true" className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded bg-[#ff90e8] p-1"><img src="/gumroad-mark.svg" alt="" width="16" height="16" /></span>
                 Buy via Gumroad
               </a>}
-              {paddlePrimaryVisible && <p className="text-center text-xs text-muted-foreground">Secure checkout powered by Paddle. Your license key will be delivered by email.</p>}
+              {paddlePrimaryVisible && <p className="text-center text-xs text-muted-foreground">Secure payment through Paddle.</p>}
             </div>
 
-            <div className="mt-6 flex items-start gap-2 text-sm text-muted-foreground">
+            <p className="purchase-help mt-4">Need help? <a href="mailto:support@computoraai.com">Email support</a>.</p>
+
+          </div>
+
+          <div className="grid gap-6">
+            <div className="purchase-info"><details><summary>Compatibility and activation</summary>            <div className="mt-6 flex items-start gap-2 text-sm text-muted-foreground">
               <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
               <p>
                 Galoria analyzes supported images locally after installation. License activation is the separate network-dependent step.
               </p>
-            </div>
-          </div>
-
-          <div className="grid gap-6">
+            </div></details></div>
             <div className="rounded-xl border border-border bg-card p-6">
               <h3 className="text-xl font-semibold text-foreground">What the app gives you</h3>
               <ul className="mt-4 space-y-3">
@@ -137,12 +140,7 @@ const PricingSection = () => {
 
               <div className="rounded-xl border border-border bg-card p-6">
                 <h3 className="text-lg font-semibold text-foreground">After purchase</h3>
-                <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm text-muted-foreground">
-                  <li>Complete checkout, then use the download and license instructions provided with your purchase.</li>
-                  <li>Install Galoria on your Windows PC.</li>
-                <li>Select a folder such as Downloads, Pictures, or Screenshots.</li>
-                  <li>Activate the app, review the plan, then apply only approved moves.</li>
-                </ol>
+                <ol className="mt-3 list-decimal space-y-2 pl-5 text-base leading-relaxed"><li>Open your license email and copy your key.</li><li>Download and install Galoria using your purchase instructions.</li><li>Open the app, paste your key and choose Activate.</li></ol><p className="mt-3 text-base"><a href="/docs/install/" className="underline underline-offset-4">Step-by-step installation guide</a></p>
               </div>
             </div>
 

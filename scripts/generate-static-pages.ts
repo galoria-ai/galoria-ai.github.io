@@ -95,7 +95,7 @@ function absoluteUrl(route = ""): string {
 
 function cleanGeneratedDirectories(): void {
   for (const entry of fs.readdirSync(OUTPUT_DIR, { withFileTypes: true })) {
-    if (entry.isDirectory() && entry.name !== "evidence" && entry.name !== "tools" && entry.name !== "legal") {
+    if (entry.isDirectory() && entry.name !== "evidence" && entry.name !== "tools" && entry.name !== "legal" && entry.name !== "payment-methods") {
       fs.rmSync(path.join(OUTPUT_DIR, entry.name), {
         recursive: true,
         force: true,
