@@ -13,7 +13,7 @@ export const product = {
     amount: 14.99,
     display: "$14.99",
     referenceDisplay: "$44",
-    label: "Launch price",
+    label: "Early-adopter price",
   },
   checkoutUrl: "https://computora.gumroad.com/l/galoria",
   paypalUrl: "https://www.paypal.com/ncp/payment/PZLZBDJK2C6FE",
