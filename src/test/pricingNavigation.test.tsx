@@ -89,6 +89,6 @@ describe("content-page pricing navigation", () => {
   it("keeps the header pricing link and direct Windows checkout destination", () => {
     render(<Navbar />);
     expect(screen.getByRole("link", { name: "Download" }).getAttribute("href")).toBe("/#download");
-    expect(screen.getByRole("link", { name: "Download for Windows" }).getAttribute("href")).toBe(product.checkoutUrl);
+    expect(screen.getByRole("link", { name: "Buy for Windows" }).getAttribute("href")).toBe(product.checkoutUrl);
   });
 });

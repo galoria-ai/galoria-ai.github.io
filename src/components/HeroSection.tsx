@@ -64,18 +64,18 @@ const HeroSection = () => {
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M2 3l9-1v10H2V3zm11-1l9-1v11h-9V2zM2 13h9v10l-9-1V13zm11 0h9v11l-9-1V13z" />
                 </svg>
-                Download for Windows
+                Buy for Windows
               </a>
 
               <a href="#demo" className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card px-8 py-4 text-lg font-semibold text-foreground transition-colors hover:bg-secondary">
                 <Eye className="h-5 w-5" aria-hidden="true" />
-                See workflow
+                See app screenshots
               </a>
             </div>
 
-            <div className="mt-4 text-sm text-muted-foreground">Windows 10/11 only</div>
+            <div className="mt-4 text-sm text-muted-foreground">{product.price.display} once on Gumroad ? Windows 10/11 only</div>
             <div className="mt-3 text-sm text-muted-foreground">
-              Choose a folder, check the suggested changes and organize when you are ready.
+              Download Galoria after checkout. Use the license key in your email to activate it.
             </div>
           </div>
 

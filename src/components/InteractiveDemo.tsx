@@ -132,6 +132,10 @@ const InteractiveDemo = () => {
 
   const handleOrganize = () => {
     if (animating) return;
+    if (organized) {
+      setOrganized(false);
+      return;
+    }
 
     setAnimating(true);
     setProgress(0);
@@ -153,13 +157,13 @@ const InteractiveDemo = () => {
       else if (newProgress < 40) setStatus("Analyzing image types...");
       else if (newProgress < 60) setStatus("Reading folder context...");
       else if (newProgress < 80) setStatus("Generating folder structure...");
-      else setStatus("Organizing images...");
+      else setStatus("Preparing preview...");
 
       if (currentStep >= steps) {
         clearInterval(interval);
 
         setTimeout(() => {
-          setOrganized((prev) => !prev);
+          setOrganized(true);
           setAnimating(false);
         }, 200);
       }
@@ -168,13 +172,16 @@ const InteractiveDemo = () => {
 
   return (
     <div className="mx-auto max-w-4xl">
+      <p className="mb-3 text-center text-sm text-muted-foreground">
+        This demo uses sample images. In Galoria, you review each destination and choose which originals to move.
+      </p>
       <button
         onClick={handleOrganize}
         disabled={animating}
         className="mx-auto mb-6 flex items-center gap-2 rounded-xl bg-gradient-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90 glow-shadow disabled:opacity-60"
       >
         <Wand2 className={`h-4 w-4 ${animating ? "animate-spin" : ""}`} />
-        {animating ? "Organizing..." : organized ? "Reset Images" : "Start AI Organization"}
+        {animating ? "Preparing preview..." : organized ? "Reset example" : "Preview sample folders"}
       </button>
 
       {animating && (
@@ -252,7 +259,7 @@ const InteractiveDemo = () => {
               }`}
             />
             <span className="text-sm font-semibold text-foreground">
-              Organized Structure
+              Suggested folders
             </span>
           </div>
 
@@ -266,7 +273,7 @@ const InteractiveDemo = () => {
                 className="flex h-48 items-center justify-center"
               >
                 <p className="text-sm text-muted-foreground">
-                  Click "Start AI Organization" to see the workflow.
+                  See where the sample images would go.
                 </p>
               </motion.div>
             ) : (

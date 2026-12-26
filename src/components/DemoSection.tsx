@@ -26,27 +26,27 @@ const DemoSection = () => {
       <div className="container">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-bold text-foreground md:text-5xl">
-            See the review workflow before you buy
+            See Galoria on Windows
           </h2>
 
           <p className="mt-4 text-muted-foreground md:text-lg">
-            See the Galoria app first, then the organized output folder after your image collection is sorted.
+            The screenshots show the starting folder and the result. In between, you choose Move or Keep for each image before confirming.
           </p>
         </div>
 
         <div className="mx-auto mt-12 grid max-w-6xl gap-6 md:grid-cols-2">
           <figure className="overflow-hidden rounded-xl border border-primary/20 bg-card shadow-2xl">
             <img src={firstTabImage} alt="Galoria AI opening screen for choosing a picture folder" width="1280" height="900" loading="lazy" className="h-auto w-full bg-background" />
-            <figcaption className="px-5 py-4 text-sm text-muted-foreground">Galoria AI — first tab</figcaption>
+            <figcaption className="px-5 py-4 text-sm text-muted-foreground">1. Select a folder to scan.</figcaption>
           </figure>
           <figure className="overflow-hidden rounded-xl border border-primary/20 bg-card shadow-2xl">
             <img src={resultsImage} alt="Galoria AI organized image output folder showing categories" width="1875" height="963" loading="lazy" className="h-auto w-full bg-background" />
-            <figcaption className="px-5 py-4 text-sm text-muted-foreground">Galoria AI — organized results</figcaption>
+            <figcaption className="px-5 py-4 text-sm text-muted-foreground">2. Check the output folder for the originals you chose to move.</figcaption>
           </figure>
         </div>
 
         <p className="mx-auto mt-4 max-w-xl text-center text-sm text-muted-foreground/90">
-          Real Galoria app screenshots: the opening screen and the organized output folder.
+          <a href="#download" className="font-semibold text-primary underline underline-offset-4">See pricing and payment options</a>
         </p>
       </div>
     </section>
