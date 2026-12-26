@@ -4,14 +4,14 @@ const products = [
   {
     id: "foldora",
     name: "Foldora AI",
-    description: "Organizes and renames files locally on Windows and macOS.",
+    description: "Preview suggested folders and clearer names for mixed files on Windows or macOS.",
     url: "https://foldoraai.com/",
     icon: "https://foldoraai.com/foldora-logo-32.png",
   },
   {
     id: "cleanora",
     name: "Cleanora AI",
-    description: "Sorts files into folders to clean up Windows directories.",
+    description: "Sort Windows downloads by file type and date, with a preview of each move.",
     url: "https://cleanoraai.com/",
     icon: "https://cleanoraai.com/icon-192.png",
   },
