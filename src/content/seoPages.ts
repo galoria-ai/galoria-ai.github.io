@@ -80,7 +80,7 @@ export const seoPages: SeoPage[] = [
   "directAnswer": "Galoria is a local AI photo organizer for Windows 10 and 11. It suggests folders for photos, screenshots and receipts on your PC. Choose Move to put a picture in Image Organizer Output inside the selected folder, or Keep to leave it where it is. A one-time license costs $14.99. Image analysis runs locally, while download, activation and periodic license checks need internet access.",
   "problemTitle": "How does Galoria choose a folder for each picture?",
   "problem": [
-    "A file called IMG_4829.jpg could be a family photo or a receipt. Galoria considers the filename, folder, dimensions and available metadata. For some uncertain images it can also use a caption generated on your PC. A cropped screenshot can still land in the wrong category.",
+    "Galoria considers the filename, folder, dimensions and available metadata. A locally generated caption can help with uncertain images. A cropped screenshot can still land in the wrong category.",
     "Check the source and destination paths before you approve a move. A program that uses the old path may lose track of a moved picture. Keep a separate backup and skip images that need to stay in place."
   ],
   "steps": [
@@ -91,36 +91,41 @@ export const seoPages: SeoPage[] = [
   ],
   "examples": [
     {
-      "title": "Mixed downloads (example)",
-      "before": "IMG_4829.jpg, Screenshot 2026-08-01.png, meme_004.webp, receipt.jpg",
-      "after": "Possible folders include Photos, Screenshots, Memes and Receipts. Check the proposed destination for IMG_4829.jpg."
+      title: "Two versions of the same photo",
+      before: "A folder contains a full-size photo and a smaller export with a different name.",
+      after: "Both can belong in Photos. To compare the versions visually, use digiKam's similarity view before removing either file.",
     },
     {
-      "title": "Creative project (example)",
-      "before": "logo draft.png, reference 1.jpg, color palette.webp",
-      "after": "Review suggested Design Assets moves and choose Keep for any file linked to an active project."
-    }
+      title: "A screenshot linked from a project",
+      before: "A project points to a screenshot in Pictures. Galoria suggests Screenshots.",
+      after: "Choose Keep so the link still works. To file it under a custom project name, move it manually and update the link.",
+    },
   ],
-  "comparison": {
-    "title": "AI sorting, manual sorting, or cloud AI?",
-    "summary": "The best choice depends on privacy expectations, the size of the library, and how much review you want.",
-    "rows": [
+  comparisonFirst: true,
+  comparison: {
+    title: "Galoria vs Excire Foto vs digiKam",
+    summary: "Choose a catalog to search across folders. Choose Galoria to group pictures by category in File Explorer.",
+    headers: { option: "Tool", bestFor: "Choose it when", tradeoff: "What to review" },
+    rows: [
       {
-        "option": "Galoria",
-        "bestFor": "Local Windows photo sorting with preview-first control",
-        "tradeoff": "Requires reviewing the proposed plan"
+        option: "Galoria",
+        bestFor: "You want to separate a mixed folder into ordinary Windows folders.",
+        tradeoff: "Review each suggested path. Move relocates the original. Keep leaves it in place.",
+        sources: [{ label: "Move workflow", url: "/docs/how-it-works/" }],
       },
       {
-        "option": "Manual sorting",
-        "bestFor": "Small image folders with only a few files",
-        "tradeoff": "Becomes repetitive as the library grows"
+        option: "Excire Foto",
+        bestFor: "You want to find a scene across your collection by describing it in words.",
+        tradeoff: "Review the search results in the catalog. Search leaves the original at its existing path.",
+        sources: [{ label: "Excire Foto search", url: "https://excire.com/en/excire-foto/" }],
       },
       {
-        "option": "Cloud AI organizers",
-        "bestFor": "Hosted workflows where image upload is acceptable",
-        "tradeoff": "Files may leave your device during analysis"
-      }
-    ]
+        option: "digiKam",
+        bestFor: "You want to manage albums and tags or compare similar shots.",
+        tradeoff: "Set up a collection and inspect similar images side by side before deciding which to keep.",
+        sources: [{ label: "digiKam similarity view", url: "https://docs.digikam.org/en/left_sidebar/similarity_view.html" }],
+      },
+    ],
   },
   "faqs": [
     {
@@ -153,8 +158,8 @@ export const seoPages: SeoPage[] = [
     }
   ],
   "evidence": {
-    "title": "What the Windows output looks like",
-    "summary": "The first image shows folder selection. The second shows the resulting folders in File Explorer after a demonstration. The test results below come from a separate check by Computora AI on September 6, 2026.",
+    "title": "From folder selection to a reviewed move",
+    "summary": "In a test, Galoria classified browser_dashboard.png as Screenshots using a caption describing a browser dashboard. For example, approving that move from Pictures would put the file in Pictures/Image Organizer Output/Screenshots. Choose Keep if the suggestion is wrong.",
     "facts": [
       {
         "label": "Backend regression suite",
@@ -165,11 +170,7 @@ export const seoPages: SeoPage[] = [
         "value": "12 of 12 passed"
       },
       {
-        "label": "Test-suite runtime",
-        "value": "1.986 seconds"
-      },
-      {
-        "label": "Test computer",
+        "label": "Test environment",
         "value": "Windows 11 Pro, Core i5-8350U, 8 GB RAM"
       }
     ],
@@ -178,7 +179,7 @@ export const seoPages: SeoPage[] = [
         "kind": "image",
         "src": "/evidence/galoria-folder-step.png",
         "alt": "Galoria start screen showing Choose folder, Analyze, Review and Move pictures steps, with no folder selected",
-        "caption": "Galoria's genuine folder-selection screen: choose a local picture folder before analysis and review. Open the image to read the interface at full size.",
+        "caption": "Choose a local folder here. Analyze and Review come before Move pictures.",
         "width": 1280,
         "height": 900
       },
@@ -186,12 +187,12 @@ export const seoPages: SeoPage[] = [
         "kind": "image",
         "src": "/evidence/galoria-output.png",
         "alt": "Windows File Explorer showing Galoria Image Organizer Output folders named Design Assets, Documents, Miscellaneous, Photos and Screenshots",
-        "caption": "Galoria demonstration output in Windows File Explorer, showing five ordinary folders. This does not show the individual image decisions or prove classification accuracy. Open the image to read folder names at full size.",
+        "caption": "The Screenshots folder appears alongside Photos in this separate demonstration. Open the image to inspect the folder names.",
         "width": 1875,
         "height": 961
       }
     ],
-    "note": "These 12 examples check expected categories for specific inputs. They cannot predict how many pictures in your folder will need correction. The time shown measures the automated tests only."
+    "note": "Computora AI checked 12 predefined cases on September 6, 2026. These cases checked categories, not file moves. Your own pictures may need different corrections."
   },
   "related": [
     "alternatives",
