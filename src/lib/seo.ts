@@ -1,6 +1,13 @@
 import type { SeoPage } from "@/content/seoPages";
 import { absoluteUrl, product, site } from "@/config/product";
 
+const socialImagePath = "/social-preview.png";
+export const socialImage = {
+  url: site.url + socialImagePath,
+  width: "1200",
+  height: "630",
+};
+
 export interface FaqItem {
   q: string;
   a: string;
