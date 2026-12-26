@@ -960,6 +960,7 @@ export const seoPages: SeoPage[] = [
       "If a photo must stay local, check the selected folder and its parent folders in your sync settings. Test with a non-sensitive file. Keep a separate backup before changing any paths."
     ],
     contextualLinks: [
+      { before: "Review the receipt example in ", anchor: "Galoria's 12 classification cases and Windows screenshots", href: "/blog/ai-photo-organizer-classification-test/", after: " Galoria suggested Receipts for receipt_204.jpg. Choose Keep if the picture must stay at its synced path. Move places it under Image Organizer Output in the selected folder, where your sync service may pick it up." },
       { before: "If you plan to sort pictures while traveling, check ", anchor: "which steps require an internet connection", href: "/offline-ai-photo-organizer/", after: " before you leave." },
       { before: "Read ", anchor: "Galoria's privacy documentation", href: "/docs/privacy/", after: " for details about local processing and connected services." },
     ],
@@ -1045,6 +1046,7 @@ export const seoPages: SeoPage[] = [
       "Automatic sorting reduces repetition, but it should still keep the user in control through a preview step and an easy way to exclude specific images.",
     ],
     contextualLinks: [
+      { before: "Try a similar decision using ", anchor: "Galoria's 12 classification cases and Windows screenshots", href: "/blog/ai-photo-organizer-classification-test/", after: " A browser dashboard was classified as Screenshots. If yours belongs with a client project, choose Keep and file it yourself. Move would put it under Image Organizer Output in the proposed category." },
       { before: "For the manual folder tools already included with Windows, see ", anchor: "Galoria versus Microsoft Photos", href: "/alternatives/microsoft-photos/", after: " and decide whether a proposed move plan would add value." },
     ],
     steps: [
@@ -1290,6 +1292,7 @@ seoPages.push({
     "Try the same task on a small copied folder. Check what shows up in File Explorer and how you would recover a mistaken move."
   ],
   contextualLinks: [
+    { before: "See ", anchor: "Galoria's 12 classification cases and Windows screenshots", href: "/blog/ai-photo-organizer-classification-test/", after: " for the inputs, results and limits of this check." },
     { before: "For occasional filing, compare ", anchor: "Microsoft Photos and Galoria", href: "/alternatives/microsoft-photos/", after: " for browsing, search and manual moves." },
     { before: "For a growing archive, compare ", anchor: "digiKam and Galoria", href: "/alternatives/digikam/", after: " for local AI, tags, face recognition and recovery." },
     { before: "If your priority is a second copy across devices, see ", anchor: "local photo sorting versus cloud backup", href: "/photo-organizer-vs-cloud/", after: "." },
@@ -1300,6 +1303,31 @@ seoPages.push({
     "Compare image selection, destination previews, conflicts, history, and undo.",
     "Test the preferred approach on a copied mixed-image folder before an important archive.",
   ],
+  evidence: {
+    "title": "Where Galoria puts a screenshot",
+    "summary": "Choose a folder and review the suggested category for each image. If a capture belongs with a project, choose Keep to preserve its path. Choose Move to file an approved screenshot under Image Organizer Output/Screenshots inside the selected folder.",
+    "facts": [
+      {
+        "label": "Windows classification check",
+        "value": "12 of 12 predefined cases passed on September 6, 2026"
+      },
+      {
+        "label": "Classification with a browser dashboard caption",
+        "value": "Screenshots"
+      }
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "/evidence/galoria-output.png",
+        "alt": "Windows File Explorer showing Design Assets, Documents, Miscellaneous, Photos and Screenshots inside Image Organizer Output",
+        "caption": "File Explorer shows the folders from a separate demonstration. Open the capture to read their names at full size.",
+        "width": 1875,
+        "height": 961
+      }
+    ],
+    "note": "A category filter helps you review images. To use a custom destination, choose Keep and file the picture manually. The 12 cases cannot predict how often your own images will need correction."
+  },
   examples: [
     {
       title: "Private mixed image folder",
@@ -1378,6 +1406,7 @@ seoPages.push({
     "Use a copied sample before changing your archive. With Galoria, keep the move history and a separate backup: Undo requires a valid license and the moved files to remain available; it can restore under a numbered name if an original path is occupied. With digiKam, check import/move/copy, deletion, and editor-versioning settings; keep independent copies of the images and back up the collection database. Neither a preview nor a catalog replaces a backup."
   ],
   "contextualLinks": [
+    { before: "See the difference between assigning a category and filing a picture in ", anchor: "Galoria's 12 classification cases and Windows screenshots", href: "/blog/ai-photo-organizer-classification-test/", after: " The receipt case expected Receipts. Review that folder under Image Organizer Output before choosing Move. If you need a custom album hierarchy, choose Keep and organize the picture in your collection." },
     {
       "before": "For Galoria's physical output and source-path changes, read ",
       "anchor": "how approved images become ordinary folders",
@@ -1561,6 +1590,7 @@ seoPages.push({
     "This comparison is published by Computora AI, the publisher of Galoria. Microsoft claims were checked against Microsoft's official documentation on November 7, 2026. Galoria behavior was checked against application source; this is not a hands-on performance or accuracy comparison.",
   ],
   contextualLinks: [
+    { before: "For a concrete search and filing example, see ", anchor: "Galoria's 12 classification cases and Windows screenshots", href: "/blog/ai-photo-organizer-classification-test/", after: " The browser dashboard case produced Screenshots. If finding the image is enough, choose Keep. To change its path, check the proposed Image Organizer Output/Screenshots destination and choose Move." },
     { before: "For image formats, decoder requirements and scan limits, see ", anchor: "Galoria's supported-file documentation", href: "/docs/supported-file-types/", after: "." },
     { before: "For physical output, history and recovery, read ", anchor: "how Galoria's reviewed moves work", href: "/docs/how-it-works/", after: "." },
   ],
