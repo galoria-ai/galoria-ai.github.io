@@ -44,7 +44,7 @@ const HeroSection = () => {
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">
-            Galoria AI sorts photos, screenshots and other pictures into clear folders on Windows. Review the suggested folders, then choose which pictures to organize.
+            Galoria suggests folders for photos, screenshots and receipts on your Windows PC. Review each destination, then choose which originals to move.
           </p>
 
           <div className="mt-10 flex flex-col items-center gap-4">

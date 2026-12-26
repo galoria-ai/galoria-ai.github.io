@@ -15,14 +15,29 @@ const articles = [
     description: "How to turn unclear image folders into reviewed categories that make sense when browsing later.",
   },
   {
+    title: "Galoria vs cloud AI",
+    href: "/photo-organizer-vs-cloud/",
+    description: "Compare local sorting, backup and what happens when your Windows Pictures folder already syncs.",
+  },
+  {
+    title: "Compare Windows photo organizers",
+    href: "/alternatives/",
+    description: "Choose Microsoft Photos for manual filing, digiKam for a catalog or Galoria for suggested folder moves.",
+  },
+  {
+    title: "Sort a Windows folder",
+    href: "/windows-photo-organizer/",
+    description: "Follow a small example in File Explorer to see which files move and which stay in place.",
+  },
+  {
     title: "Offline AI photo organizer",
     href: "/offline-ai-photo-organizer/",
     description: "What local processing protects, what it does not, and what to verify before using any AI photo organizer.",
   },
   {
-    title: "Galoria vs cloud AI",
-    href: "/photo-organizer-vs-cloud/",
-    description: "Compare local AI suggestions with cloud image organizers and their upload tradeoffs.",
+    title: "Galoria classification test",
+    href: "/blog/ai-photo-organizer-classification-test/",
+    description: "See the 12 cases Computora AI checked, the Windows output folders and the limits of the results.",
   },
   {
     title: "Install Galoria",

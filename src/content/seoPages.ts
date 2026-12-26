@@ -72,33 +72,33 @@ export const seoPages: SeoPage[] = [
   "route": "ai-photo-organizer",
   "kind": "landing",
   "topic": "photos",
-  "title": "Local AI Photo Organizer for Windows",
-  "h1": "AI Photo Organizer for Windows",
-  "description": "Organize screenshots, camera photos, receipts, memes, and design assets on Windows with local AI. Review every destination before images move.",
+  "title": "Local AI Photo Organizer for Windows 10 & 11",
+  "h1": "Local AI Photo Organizer for Windows",
+  "description": "Sort photos, screenshots and receipts locally on Windows 10 or 11. See where Galoria moves originals, inspect real output folders and check the $14.99 price.",
   "eyebrow": "Local photo organization",
-  "updatedAt": "2026-10-28",
-  "directAnswer": "Galoria is a $14.99 one-time AI photo organizer for Windows 10 and 11. It organizes JPG, JPEG, PNG, WEBP, GIF, BMP, TIFF, HEIC, and HEIF files. Local analysis combines filenames, folder context, metadata, dimensions, and optional visual captions from the packaged model, then proposes categories such as Photos, Screenshots, Receipts, Documents, Design Assets, and Memes. Review each proposed destination and choose Move or Keep before images move. Download, license activation, and periodic license validation require internet access; the packaged model and organization workflow run locally without a separate model download.",
-  "problemTitle": "Why photo libraries get hard to browse",
+  "updatedAt": "2026-12-26",
+  "directAnswer": "Galoria is a local AI photo organizer for Windows 10 and 11. It suggests folders for photos, screenshots and receipts on your PC. Choose Move to put a picture in Image Organizer Output inside the selected folder, or Keep to leave it where it is. A one-time license costs $14.99. Image analysis runs locally, while download, activation and periodic license checks need internet access.",
+  "problemTitle": "How does Galoria choose a folder for each picture?",
   "problem": [
-    "Windows photo folders often mix camera imports, screenshots, memes, wallpapers, receipts, scanned documents, design assets, and exports from other apps. A folder can contain useful images without revealing what any of them are for.",
-    "Manual sorting is slow when filenames do not explain the image. You usually need a combination of folder context, image type, and a review step to keep the result usable later."
+    "A file called IMG_4829.jpg could be a family photo or a receipt. Galoria considers the filename, folder, dimensions and available metadata. For some uncertain images it can also use a caption generated on your PC. A cropped screenshot can still land in the wrong category.",
+    "Check the source and destination paths before you approve a move. A program that uses the old path may lose track of a moved picture. Keep a separate backup and skip images that need to stay in place."
   ],
   "steps": [
-    "Choose one mixed image folder, such as Downloads or Pictures.",
+    "Choose a backed-up sample of mixed pictures from Downloads or Pictures.",
     "Let Galoria inspect filenames and local image signals on your PC.",
     "Review destinations and conflicts, then exclude unsuitable suggestions and handle them manually.",
-    "Apply only the organization plan that matches how you browse images later."
+    "Approve the selected moves with a valid license, then open Image Organizer Output in File Explorer to check the result."
   ],
   "examples": [
     {
-      "title": "Mixed downloads",
+      "title": "Mixed downloads (example)",
       "before": "IMG_4829.jpg, Screenshot 2026-08-01.png, meme_004.webp, receipt.jpg",
-      "after": "Photos/Camera, Screenshots/Work, Memes, and Receipts"
+      "after": "Possible folders include Photos, Screenshots, Memes and Receipts. Check the proposed destination for IMG_4829.jpg."
     },
     {
-      "title": "Creative project",
+      "title": "Creative project (example)",
       "before": "logo draft.png, reference 1.jpg, color palette.webp",
-      "after": "Design/Logos, Design/References, Design/Palettes"
+      "after": "Review suggested Design Assets moves and choose Keep for any file linked to an active project."
     }
   ],
   "comparison": {
@@ -128,8 +128,8 @@ export const seoPages: SeoPage[] = [
       "answer": "No. The workflow is designed to analyze supported image files locally on Windows before any move is applied."
     },
     {
-      "question": "Can I review the plan first?",
-      "answer": "Yes. Galoria is built around a preview step so you can inspect destinations and conflicts before changes are applied."
+      "question": "Does Galoria move or copy my original photos?",
+      "answer": "Preview leaves the files in place. Once you approve the plan, Galoria moves the selected originals into ordinary Windows folders. Keep a separate backup if you need a second copy."
     },
     {
       "question": "What kinds of images work best?",
@@ -153,8 +153,8 @@ export const seoPages: SeoPage[] = [
     }
   ],
   "evidence": {
-    "title": "Real interface captures and tested classification cases",
-    "summary": "The captures below show Galoria's local picture-folder workflow and a resulting Windows folder structure. On September 6, 2026, all 26 backend tests passed, including 12 representative filename, metadata, and caption classification cases plus uncertainty and false-positive checks.",
+    "title": "What the Windows output looks like",
+    "summary": "The first image shows folder selection. The second shows the resulting folders in File Explorer after a demonstration. The test results below come from a separate check by Computora AI on September 6, 2026.",
     "facts": [
       {
         "label": "Backend regression suite",
@@ -191,15 +191,27 @@ export const seoPages: SeoPage[] = [
         "height": 961
       }
     ],
-    "note": "The 12 fixtures are curated regression cases, not a universal accuracy percentage. Test-suite runtime is also not end-to-end photo-library speed; image decoding, optional visual analysis, storage, and hardware affect real runs."
+    "note": "These 12 examples check expected categories for specific inputs. They cannot predict how many pictures in your folder will need correction. The time shown measures the automated tests only."
   },
   "related": [
-    "blog/ai-photo-organizer-classification-test",
+    "alternatives",
     "organize-photos-with-ai",
     "offline-ai-photo-organizer",
-    "automatic-photo-organizer"
+    "windows-photo-organizer"
   ],
   "contextualLinks": [
+    {
+      "before": "See which mistakes the publisher checked for in ",
+      "anchor": "Galoria's 12 classification cases",
+      "href": "/blog/ai-photo-organizer-classification-test/",
+      "after": ", including a camera photo of a window that could be mistaken for a screenshot."
+    },
+    {
+      "before": "Compare ",
+      "anchor": "Galoria, Microsoft Photos and digiKam on Windows",
+      "href": "/photo-organizer-windows/",
+      "after": " if you also need editing, face recognition or a photo catalog."
+    },
     {
       "before": "For screenshot-heavy folders, choose between ",
       "anchor": "reviewed image moves and OCR text extraction",
@@ -769,35 +781,39 @@ export const seoPages: SeoPage[] = [
     route: "windows-photo-organizer",
     kind: "landing",
     topic: "windows",
-    title: "Windows Photo Organizer for Local Image Libraries",
-    h1: "Windows Photo Organizer",
+    title: "How to Sort Mixed Pictures into Folders on Windows",
+    h1: "How to Sort a Mixed Pictures Folder on Windows",
     description:
-      "A Windows photo organizer for local image libraries, screenshot folders, and mixed downloads that need a preview-first sort order.",
+      "Sort a copy of your Windows Pictures folder by image type. Check which originals move, where to find the output and how to keep project files in place.",
     eyebrow: "Windows image library",
-    updatedAt,
+    updatedAt: "2026-12-26",
     directAnswer:
-      "A Windows photo organizer is useful when the library keeps growing and the folder names no longer explain what is inside. Galoria keeps the work local and preview-first.",
-    problemTitle: "Local image libraries need retrieval-friendly structure",
+      "Start with a copy of one mixed folder on Windows 10 or 11. If you know where each picture belongs, create folders in File Explorer and move the files yourself. For a batch of screenshots, receipts and camera photos, Galoria can suggest destinations locally. Review each path and approve only the moves you want.",
+    problemTitle: "Which pictures should stay in their current folders?",
     problem: [
-      "A photo library can include personal albums, work screenshots, product images, and downloads from many apps. Those images are easier to keep than to rediscover later.",
-      "A good structure uses a small number of categories that match how you browse, not just how the images were originally saved by the app that created them.",
+      "Keep a project logo where your design file expects it. Moving that image can break a link even when the suggested category is correct. A loose screenshot in Downloads is a better candidate for a first move.",
+      "Galoria can include images from subfolders. Check the full source path when two pictures share the same name. If a destination filename is taken, Galoria can add a number. Two files named IMG_0001.jpg may contain different photos."
+    ],
+    contextualLinks: [
+      { before: "See ", anchor: "the actual output folders in File Explorer", href: "/automatic-photo-organizer/", after: " before choosing a large batch." },
+      { before: "If you mainly want to find photos where they already are, ", anchor: "compare Microsoft Photos and Galoria", href: "/alternatives/microsoft-photos/", after: "." },
     ],
     steps: [
-      "Choose the image folder that feels hardest to browse.",
-      "Let Galoria propose a structure based on local signals.",
-      "Check the preview and choose Keep for images whose proposed folders you do not want.",
-      "Apply the changes once the categories feel natural.",
+      "Back up your library and copy a few representative files into a test folder.",
+      "Select the test folder in Galoria and inspect the proposed category and destination for each picture.",
+      "Choose Keep for linked files and uncertain suggestions. Choose Move for the pictures you want to file.",
+      "Approve the selection with a valid license. Check the completion result and open Image Organizer Output inside the test folder.",
     ],
     examples: [
       {
-        title: "Personal library",
-        before: "Family photos, screenshots, and saved memes in one place",
-        after: "Photos/Family, Screenshots, and Memes",
+        title: "Example of an approved move",
+        before: "Test contains a capture named Screenshot_001.png. You review the proposed Screenshots folder and choose Move.",
+        after: "After a successful move, look in Test/Image Organizer Output/Screenshots for Screenshot_001.png if the name was available.",
       },
       {
-        title: "Work folder",
-        before: "Reference images, UI captures, and exported product shots",
-        after: "Work/References, Work/Screenshots, Work/Product",
+        title: "Example of a file to keep",
+        before: "A slide deck links to Test/Project/logo.png. The preview suggests Design Assets.",
+        after: "Choose Keep so the slide deck can still find the logo at its original path.",
       },
     ],
     comparison: {
@@ -818,25 +834,25 @@ export const seoPages: SeoPage[] = [
         {
           option: "Cloud AI services",
           bestFor: "Hosted workflows already integrated elsewhere",
-          tradeoff: "Images may be uploaded for analysis",
+          tradeoff: "Check which originals upload, how storage is billed and how to export your collection.",
         },
       ],
     },
     faqs: [
       {
-        question: "Does it support large image collections?",
+        question: "Can I leave my existing folder structure intact?",
         answer:
-          "Yes. It is designed for local Windows folders that contain many image files, although reviewing in batches is still smart.",
+          "Preview leaves paths intact. If you approve a move, the selected image leaves its old folder. Use a copied folder if you want the original layout as well.",
       },
       {
         question: "Can I use it for screenshots only?",
         answer:
-          "Yes. Screenshot-heavy folders are a strong fit for Galoria.",
+          "Yes. Select a folder of captures and check the suggestions, especially for renamed or cropped screenshots. To find pictures by words visible inside them, use a tool with text recognition.",
       },
       {
         question: "Can it help with photos from phone backups?",
         answer:
-          "Yes. Start with a backup folder and review the proposed categories before applying changes.",
+          "Yes. Work on a copy of an exported folder. Check the supported image formats and inspect the destinations before approving moves.",
       },
     ],
     related: [
@@ -930,24 +946,28 @@ export const seoPages: SeoPage[] = [
     route: "photo-organizer-vs-cloud",
     kind: "comparison",
     topic: "privacy",
-    title: "Galoria vs Cloud AI Photo Organizers",
-    h1: "Galoria vs Cloud AI Photo Organizers",
+    title: "Local Photo Sorting vs Cloud Photo Backup",
+    h1: "Galoria vs Cloud Photo Organizers",
     description:
-      "Compare local Windows photo sorting with cloud-based AI organizers by privacy, control, setup effort, and whether image uploads are required.",
-    eyebrow: "Comparison",
-    updatedAt,
+      "Compare local folder sorting and cloud backup. See how Galoria moves photos on Windows and what to check if your Pictures folder already syncs.",
+    eyebrow: "Workflow comparison by Computora AI",
+    updatedAt: "2026-12-26",
     directAnswer:
-      "Choose Galoria when you want local Windows photo sorting with a preview-first workflow. Choose cloud AI organizers when you are fine sending images to a hosted service for analysis.",
-    problemTitle: "The main difference is where the work happens",
+      "Choose Galoria to sort existing files into Windows folders without uploading pictures for analysis. Choose a cloud service with photo backup if you need a second copy online and access from several devices. You can use both. Check which folders already sync before moving private images.",
+    problemTitle: "What happens if Pictures already syncs to the cloud?",
     problem: [
-      "A local organizer keeps the planning step on your device and is easier to explain for private photos, screenshots, and work images.",
-      "A cloud organizer can be helpful for hosted workflows, but it introduces upload, retention, and vendor-policy questions that you need to evaluate carefully.",
+      "Galoria analyzes images on your PC. A sync app can still upload files in a folder it monitors. For example, if Pictures syncs, creating Image Organizer Output inside Pictures can put the new folders within the same sync area.",
+      "If a photo must stay local, check the selected folder and its parent folders in your sync settings. Test with a non-sensitive file. Keep a separate backup before changing any paths."
+    ],
+    contextualLinks: [
+      { before: "If you plan to sort pictures while traveling, check ", anchor: "which steps require an internet connection", href: "/offline-ai-photo-organizer/", after: " before you leave." },
+      { before: "Read ", anchor: "Galoria's privacy documentation", href: "/docs/privacy/", after: " for details about local processing and connected services." },
     ],
     steps: [
       "Decide whether the images should stay local during organization.",
       "Check whether the tool shows a preview before any folder move happens.",
       "Confirm the Windows workflow and the image types you expect to sort.",
-      "Test one mixed folder before relying on any larger library cleanup.",
+      "Check a test file in the output folder on your PC and in any connected account before organizing a larger collection.",
     ],
     examples: [
       {
@@ -968,13 +988,13 @@ export const seoPages: SeoPage[] = [
       rows: [
         {
           option: "Galoria",
-          bestFor: "Windows users who want local planning and preview",
-          tradeoff: "Not a hosted service",
+          bestFor: "Reviewing proposed destinations on a single Windows PC before moving originals",
+          tradeoff: "You maintain your own backup. Activation and periodic license checks need a connection.",
         },
         {
           option: "Cloud AI organizers",
-          bestFor: "Users already comfortable with remote image processing",
-          tradeoff: "Images may be uploaded for analysis",
+          bestFor: "Keeping a hosted library accessible across devices",
+          tradeoff: "Check which originals upload, how storage is billed and how to export your collection",
         },
         {
           option: "Manual sorting",
@@ -985,14 +1005,14 @@ export const seoPages: SeoPage[] = [
     },
     faqs: [
       {
-        question: "Is cloud processing always less private?",
+        question: "Can I use Galoria without uploading my pictures?",
         answer:
-          "It usually requires more trust because images are uploaded to a provider before the sorting plan is created.",
+          "Yes. Galoria analyzes images locally. Check whether a separate service already syncs the source or output folder to an online account.",
       },
       {
         question: "What should I check in a cloud service?",
         answer:
-          "Check upload behavior, retention terms, preview behavior, and whether you can easily undo a bad sort.",
+          "Check which folders upload automatically, how long the service retains deleted pictures and whether you can download the originals.",
       },
       {
         question: "Can Galoria replace a cloud organizer?",
@@ -1099,14 +1119,14 @@ export const seoPages: SeoPage[] = [
     h1: "Galoria AI Photo Organizer Classification Test",
     description:
       "Review Galoria's 12 representative photo-classification cases, 26 passing backend tests, Windows environment, real interface captures, and test limitations.",
-    eyebrow: "Reproducible product evidence",
-    updatedAt: "2026-09-06",
+    eyebrow: "Test results published by Computora AI",
+    updatedAt: "2026-12-26",
     directAnswer:
-      "On September 6, 2026, Galoria passed all 26 backend tests in 1.986 seconds on Windows 11 Pro with a Core i5-8350U and 8 GB of RAM. A representative regression set correctly handled all 12 defined category cases, including work, people, travel, products, receipts, documents, screenshots, wallpapers, design assets, memes, and pets. This is a curated regression result, not a claim of 100% real-world accuracy.",
+      "On September 6, 2026, Galoria passed all 12 predefined classification cases in Computora AI's Windows test suite. The full suite of 26 backend tests took 1.986 seconds on one PC. Each case compares a known input with an expected category. Your own mix of images may need more corrections.",
     problemTitle: "Why photo-organizer evidence needs edge cases",
     problem: [
       "A useful image organizer must do more than match obvious words. Galoria's regression suite checks that a camera photo of a window is not treated as a screenshot, an abstract camera photo is not forced into Wallpapers, and a small unknown image can remain uncertain instead of receiving a confident but weak category.",
-      "The suite also covers preview capabilities, changed-file rejection, duplicate verification with a full hash, undo history, bounded progress updates, metadata workers, and caption limits. These checks reduce known regressions while leaving the final destination visible to the user.",
+      "The suite also covers preview capabilities, changed-file rejection, duplicate verification with a full hash, undo history, bounded progress updates, metadata workers, and caption limits. These checks cover behavior beyond classification. You can inspect the destination for each file before approving a move.",
     ],
     steps: [
       "Prepare representative filenames, image metadata, and optional local visual captions with an expected category for each case.",
@@ -1162,8 +1182,8 @@ export const seoPages: SeoPage[] = [
       },
     ],
     evidence: {
-      title: "Observed Galoria test evidence",
-      summary: "The regression results and product captures document both machine-checked behavior and the user-visible workflow.",
+      title: "What the tests and screenshots show",
+      summary: "The table summarizes the September 6 run. The screenshots show folder selection and demonstration output. Neither image records the decisions for the 12 test cases.",
       facts: [
         { label: "Backend tests", value: "26 passed, 0 failed" },
         { label: "Representative fixtures", value: "12 passed, 0 failed" },
@@ -1188,8 +1208,11 @@ export const seoPages: SeoPage[] = [
           height: 961,
         },
       ],
-      note: "No general accuracy percentage or guaranteed scan speed is inferred from these fixtures. A broader benchmark would require a labeled image dataset, repeated runs, and documented model/runtime versions.",
+      note: "No general accuracy percentage or guaranteed scan speed is inferred from these fixtures. For your own check, include a renamed screenshot and a camera photo with a similar shape. Review each proposed destination.",
     },
+    contextualLinks: [
+      { before: "To check a similar mix on your own PC, follow ", anchor: "the Windows sample-folder walkthrough", href: "/windows-photo-organizer/", after: " and count the destinations you would change before approving any moves." },
+    ],
     related: [
       "ai-photo-organizer",
       "organize-screenshots-automatically",
@@ -1205,15 +1228,20 @@ if (privatePhotoBase) {
   seoPages.push({
     ...privatePhotoBase,
     route: "best-private-ai-photo-organizer",
+    updatedAt: "2026-12-26",
     title: "Private AI Photo Organizer for Windows",
-    h1: "Best Private AI Photo Organizer for Windows",
-    description: "Compare private photo organization approaches and see how Galoria categorizes image folders locally with a review-first workflow.",
+    h1: "How to Organize Private Photos on a Windows PC",
+    description: "See what Galoria analyzes locally, when licensing needs internet and how to review private photos on Windows without moving sensitive files by mistake.",
     eyebrow: "Private AI photo organization",
-    directAnswer: "Galoria is a strong fit for private photo organization on Windows because it analyzes supported image folders locally, proposes categories and destination folders, and lets you review every change before applying it. It is designed for screenshots, camera photos, receipts, scans, and mixed image folders without requiring a cloud photo upload.",
-    problemTitle: "Private photo organization needs more than a no-cloud slogan",
+    directAnswer: "Galoria analyzes photos locally on Windows 10 and 11. You can review the suggested folders without uploading pictures for classification. Internet access is required for download, activation and periodic license checks. If you also use a sync service, check where it stores copies of the folder you select.",
+    problemTitle: "What information does Galoria use on your PC?",
     problem: [
-      "A private photo organizer should explain what happens on the device, which files and signals it supports, and whether proposed moves can be reviewed and excluded. Privacy is useful only when the workflow also protects against wrong categories and accidental moves.",
-      "Galoria combines local image analysis with a visible plan. You can review proposed destinations, exclude ambiguous photos, and keep local history for undo subject to file and path checks.",
+      "A receipt named IMG_1234.jpg gives little away. Galoria can use its folder, metadata, dimensions and an optional local caption to suggest a category. Review the destination yourself, especially when a receipt or medical scan sits among family pictures.",
+      "A file can stay on your PC and still end up in a folder other people can see. Check who has access to the selected folder and its Image Organizer Output subfolder. Choose Keep for anything you want left at its original path.",
+    ],
+    contextualLinks: [
+      { before: "Read ", anchor: "Galoria's privacy documentation", href: "/docs/privacy/", after: " for information about local processing and online services." },
+      { before: "See ", anchor: "how photo sorting interacts with cloud sync", href: "/photo-organizer-vs-cloud/", after: " if your Pictures folder already syncs across devices." },
     ],
     steps: [
       "Choose a copied Pictures, Screenshots, Downloads, or camera-roll folder.",
@@ -1247,24 +1275,28 @@ if (privatePhotoBase) {
 seoPages.push({
   route: "alternatives",
   kind: "comparison",
-  topic: "privacy",
-  title: "Best Private Photo Organizer Alternatives",
-  h1: "Private Photo Organizer Alternatives",
+  topic: "windows",
+  title: "Galoria vs Microsoft Photos vs digiKam on Windows",
+  h1: "Which Windows Photo Organizer Fits Your Library?",
   description:
-    "Compare Galoria with cloud photo services, manual folders, and traditional library managers for private photo organization on Windows.",
-  eyebrow: "Photo organizer comparison hub",
-  updatedAt,
+    "Compare Microsoft Photos, digiKam and Galoria for Windows. Choose between manual filing, a searchable local catalog and reviewed moves into ordinary folders.",
+  eyebrow: "Comparison by Computora AI, publisher of Galoria",
+  updatedAt: "2026-12-26",
   directAnswer:
-    "Choose Galoria when you want a focused Windows tool that analyzes supported image folders locally, proposes categories, and lets you review destinations before files move. Choose a cloud photo service when automatic backup, sharing, and cross-device access matter more than keeping the workflow entirely on the PC. Choose manual folders or a traditional library manager when detailed curation and metadata editing are the priority.",
-  problemTitle: "Photo organizers solve different library problems",
+    "Start with Microsoft Photos if you want to browse a folder and move a few pictures yourself. Choose digiKam for a family archive you want to tag, search and edit over time. Choose Galoria if you want suggested destinations for a mixed batch and control over each move. All three can work with local files.",
+  problemTitle: "Do you want to find a picture or change where it lives?",
   problem: [
-    "A local sorter, cloud gallery, and digital asset manager may all be called photo organizers, but they serve different needs. Compare storage location, supported formats, visual analysis, category editing, destination preview, backup, and recovery before choosing.",
-    "Irreplaceable photos deserve a cautious workflow. Keep an independent backup, test with copied images, and review uncertain screenshots, scans, receipts, and design assets before allowing any organizer to change the folder structure.",
+    "If you want to find every photo of a person across several years, a catalog with face recognition can help while you keep existing folders. If you need receipts and screenshots in separate folders for another program to open, check where the files will end up.",
+    "Try the same task on a small copied folder. Check what shows up in File Explorer and how you would recover a mistaken move."
   ],
-  contextualLinks: [{ before: "For a specific local collection manager, compare ", anchor: "Galoria vs digiKam: collection management or folder proposals", href: "/alternatives/digikam/", after: ". Both use ordinary folders and local AI; the comparison covers editing, face recognition, setup, and recovery." }],
-    steps: [
+  contextualLinks: [
+    { before: "For occasional filing, compare ", anchor: "Microsoft Photos and Galoria", href: "/alternatives/microsoft-photos/", after: " for browsing, search and manual moves." },
+    { before: "For a growing archive, compare ", anchor: "digiKam and Galoria", href: "/alternatives/digikam/", after: " for local AI, tags, face recognition and recovery." },
+    { before: "If your priority is a second copy across devices, see ", anchor: "local photo sorting versus cloud backup", href: "/photo-organizer-vs-cloud/", after: "." },
+  ],
+  steps: [
     "Decide whether your priority is local privacy, cloud access, or detailed library management.",
-    "Check image-format support and whether analysis requires an upload.",
+    "Check whether the tool can open your camera files and whether analysis requires an upload.",
     "Compare image selection, destination previews, conflicts, history, and undo.",
     "Test the preferred approach on a copied mixed-image folder before an important archive.",
   ],
@@ -1281,37 +1313,36 @@ seoPages.push({
     },
   ],
   comparison: {
-    title: "Galoria alternatives by priority",
-    summary:
-      "Choose by where your photos should live and how much control you need before organization changes are applied.",
+    title: "What each Windows tool does with a folder",
+    summary: "Pick a task you repeat and check what you would need to review each time.",
     rows: [
       {
+        option: "Microsoft Photos",
+        bestFor: "Browse and edit pictures, create folders and drag selected files into them.",
+        tradeoff: "You choose the destination for each group yourself.",
+      },
+      {
+        option: "digiKam",
+        bestFor: "Maintain albums, tags and face labels across a collection of ordinary folders.",
+        tradeoff: "Set up a collection database and review suggested matches if you enable face recognition.",
+      },
+      {
         option: "Galoria",
-        bestFor: "Local Windows image categorization with review-first control",
-        tradeoff: "Focused desktop workflow rather than hosted backup and sharing",
-      },
-      {
-        option: "Cloud photo services",
-        bestFor: "Cross-device backup, search, albums, and sharing",
-        tradeoff: "Images are uploaded or synchronized to a hosted service",
-      },
-      {
-        option: "Manual or library managers",
-        bestFor: "Careful curation, metadata editing, and custom archives",
-        tradeoff: "Requires more setup and ongoing manual decisions",
+        bestFor: "Review proposed folders for mixed images on Windows 10 or 11. A license costs $14.99.",
+        tradeoff: "Approved moves change file paths. Keep a backup and review uncertain categories.",
       },
     ],
   },
   faqs: [
     {
-      question: "What is the best private photo organizer for Windows?",
+      question: "Can I organize photos on Windows without buying Galoria?",
       answer:
-        "Galoria is a strong fit when local analysis and a reviewable folder plan matter. A traditional library manager may be better when advanced metadata editing is the primary need.",
+        "Yes. You can file pictures manually with File Explorer or Microsoft Photos. The free, open-source digiKam also offers albums and tags. Galoria adds a destination proposal for each image in the move plan.",
     },
     {
       question: "Does Galoria replace cloud photo backup?",
       answer:
-        "No. Galoria organizes supported image folders locally; it is not a hosted backup or multi-device sharing service.",
+        "No. Galoria moves approved originals into folders on your PC. Keep an independent copy of important pictures.",
     },
     {
       question: "Can Galoria organize screenshots as well as photos?",
@@ -1321,7 +1352,7 @@ seoPages.push({
   ],
   related: [
     "best-private-ai-photo-organizer",
-    "photo-organizer-vs-cloud",
+    "ai-photo-organizer",
     "photo-organizer-vs-manual",
     "blog/ai-photo-organizer-classification-test",
   ],

@@ -1,3 +1,4 @@
+import type { SeoPage } from "@/content/seoPages";
 import { absoluteUrl, product, site } from "@/config/product";
 
 export interface FaqItem {
@@ -8,7 +9,7 @@ export interface FaqItem {
 export const homepageMetadata = {
   title: "AI Photo Organizer for Windows | Galoria AI",
   description:
-    "Organize pictures with AI on Windows. Galoria sorts photos and screenshots into clear folders, with a preview before you choose what moves.",
+    "Organize photos, screenshots and receipts locally on Windows 10 or 11. Preview folder destinations and choose which originals move. Pay $14.99 once.",
 };
 
 export function organizationSchema() {
@@ -65,7 +66,12 @@ export function softwareApplicationSchema() {
     applicationCategory: "UtilitiesApplication",
     operatingSystem: product.platforms.supported.join(", "),
     description: homepageMetadata.description,
-    featureList: product.claims,
+    featureList: [
+      "Local image analysis",
+      "Destination preview with Move and Keep choices",
+      "Approved moves into Windows folders",
+      "Undo the latest operation with local history and a valid license",
+    ],
     offers: {
       "@type": "Offer",
       price: product.price.amount.toFixed(2),
@@ -75,6 +81,45 @@ export function softwareApplicationSchema() {
     },
     publisher: { "@id": "https://computoraai.com/#organization" },
   };
+}
+
+export function contentPageSchema(page: SeoPage) {
+  const isProduct = page.route === "ai-photo-organizer";
+  const isTest = page.route === "blog/ai-photo-organizer-classification-test";
+  const pageUrl = absoluteUrl(page.route);
+  const softwareRef = { "@id": `${site.url}/#software` };
+  const publisher = { "@id": `${site.url}/#organization` };
+  const article = ["guide", "comparison", "use-case"].includes(page.kind);
+
+  return [
+    {
+      "@type": article ? "Article" : "WebPage",
+      "@id": `${pageUrl}#page`,
+      url: pageUrl,
+      headline: page.h1,
+      name: page.title,
+      description: page.description,
+      dateModified: page.updatedAt,
+      inLanguage: "en",
+      author: publisher,
+      publisher,
+      isPartOf: { "@id": `${site.url}/#website` },
+      ...(isProduct && { mainEntity: softwareRef }),
+      ...((isProduct || isTest) && {
+        about: softwareRef,
+        image: page.evidence?.media
+          .filter(item => item.kind === "image")
+          .map(item => ({
+            "@type": "ImageObject",
+            contentUrl: new URL(item.src, site.url).href,
+            caption: item.caption,
+            width: item.width,
+            height: item.height,
+          })),
+      }),
+    },
+    ...(isProduct ? [softwareApplicationSchema()] : []),
+  ];
 }
 
 export function faqSchema(faqs: FaqItem[], id?: string) {

@@ -3,7 +3,7 @@ import { product, site } from "@/config/product";
 export const homepageFaqs = [
   {
     q: "How does Galoria organize pictures with AI?",
-    a: "Galoria is an AI photo organizer for Windows. Choose a folder and it suggests categories for your photos and screenshots automatically. Check the preview, then choose which pictures move into those folders.",
+    a: "Galoria suggests folders for photos, screenshots and receipts on Windows 10 and 11. It uses filenames, folder context, image metadata and optional visual captions generated on your PC. Review each destination and choose Move or Keep.",
   },
   {
     q: "Does Galoria upload my photos?",
@@ -11,11 +11,11 @@ export const homepageFaqs = [
   },
   {
     q: "Can I preview changes before images move?",
-    a: "Yes. Galoria shows each image with its proposed folder and lets you choose Move or Keep before applying changes.",
+    a: "Yes. Preview leaves originals in place. Once you approve a move, Galoria moves the original into Image Organizer Output inside the selected folder. Choose Keep to leave a file at its current path.",
   },
   {
     q: "Can I undo changes?",
-    a: "The app keeps a local history log and supports undo for the latest organization operation after changes are applied.",
+    a: "With a valid license, you can undo the latest operation using local history if the moved files are still available. Keep a separate backup of important pictures.",
   },
   {
     q: "Does it require a subscription?",

@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { homepageFaqs } from "../src/content/homepageFaqs";
 import { syncHomepageFaqs } from "./sync-homepage-faqs";
-import { homepageSchema } from "../src/lib/seo";
+import { homepageSchema, contentPageSchema } from "../src/lib/seo";
 
 import { categories } from "../src/content/categories";
 import { docs } from "../src/content/docs";
@@ -21,7 +21,7 @@ const OUTPUT_DIR = path.resolve("public");
 const SOCIAL_IMAGE_PATH = "/social-preview.png";
 const SOCIAL_IMAGE_URL = `${SITE_URL}${SOCIAL_IMAGE_PATH}`;
 const UPDATED_AT = "2026-09-08";
-const HOMEPAGE_UPDATED_AT = "2026-12-04";
+const HOMEPAGE_UPDATED_AT = "2026-12-26";
 
 interface SupportPage {
   route: string;
@@ -285,7 +285,6 @@ function breadcrumbItems(route: string, title: string) {
 
 function schemaForPage(page: SeoPage): object {
   const breadcrumbs = breadcrumbItems(page.route, page.h1);
-  const articleKinds = new Set(["guide", "comparison", "use-case"]);
 
   return {
     "@context": "https://schema.org",
@@ -310,19 +309,7 @@ function schemaForPage(page: SeoPage): object {
         url: `${SITE_URL}/`,
         publisher: { "@id": `${SITE_URL}/#organization` },
       },
-      {
-        "@type": articleKinds.has(page.kind) ? "Article" : "WebPage",
-        "@id": `${absoluteUrl(page.route)}#page`,
-        url: absoluteUrl(page.route),
-        headline: page.h1,
-        name: page.title,
-        description: page.description,
-        dateModified: page.updatedAt,
-        inLanguage: "en",
-        author: { "@id": `${SITE_URL}/#organization` },
-        publisher: { "@id": `${SITE_URL}/#organization` },
-        isPartOf: { "@id": `${SITE_URL}/#website` },
-      },
+      ...contentPageSchema(page),
       {
         "@type": "BreadcrumbList",
         itemListElement: breadcrumbs.map((item, index) => ({
@@ -343,22 +330,6 @@ function schemaForPage(page: SeoPage): object {
           },
         })),
       },
-      ...(page.route === "ai-photo-organizer"
-        ? [
-            {
-              "@type": "SoftwareApplication",
-              "@id": `${SITE_URL}/#software`,
-              name: product.productName,
-              url: `${SITE_URL}/`,
-              applicationCategory: "UtilitiesApplication",
-              operatingSystem: product.platforms.supported.join(", "),
-              description:
-                "Galoria categorizes messy photo folders with local planning and a preview step before image moves are applied.",
-              featureList: product.claims,
-              publisher: { "@id": `${SITE_URL}/#organization` },
-            },
-          ]
-        : []),
     ],
   };
 }
@@ -1034,7 +1005,7 @@ function writeLlmsTxt(): void {
 
   const content = `# Galoria AI
 
-> Galoria is an AI photo organizer and automatic photo organizer for Windows. It suggests category folders for photos and screenshots, with a preview before you choose what moves. Image analysis runs on your computer.
+> Galoria is a local AI photo organizer for Windows. It suggests destinations for photos, screenshots and receipts. Approved moves relocate originals to ordinary folders under Image Organizer Output. Choose Keep to leave a file in place.
 
 ## Official product facts
 
@@ -1053,6 +1024,11 @@ function writeLlmsTxt(): void {
 ## Core pages
 
 ${featured}
+
+## Product evidence
+
+- [Classification cases and test limits](${absoluteUrl("blog/ai-photo-organizer-classification-test")}): Computora AI's September 6, 2026 regression checks and demonstration images.
+- [Folder selection and Windows output](${absoluteUrl("ai-photo-organizer")}#evidence-title): See the product screen and the resulting folders in File Explorer.
 
 ## Documentation
 

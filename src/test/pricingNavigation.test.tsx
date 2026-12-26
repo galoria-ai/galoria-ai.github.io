@@ -12,7 +12,7 @@ import DocsPage from "@/pages/DocsPage";
 import CategoryPage from "@/pages/CategoryPage";
 import { getPricingNavigation } from "@/lib/pricingNavigation";
 import * as analytics from "@/lib/analytics";
-import { site } from "@/config/product";
+import { product, site } from "@/config/product";
 
 vi.mock("@/components/SeoHead", () => ({ default: () => null }));
 afterEach(() => { cleanup(); vi.restoreAllMocks(); });
@@ -86,8 +86,9 @@ describe("content-page pricing navigation", () => {
     expect(track.mock.calls.some(([event]) => String(event) === "purchase")).toBe(false);
   });
 
-  it("takes the shared header to the homepage, not a nonexistent local fragment", () => {
+  it("keeps the header pricing link and direct Windows checkout destination", () => {
     render(<Navbar />);
-    expect(screen.getByRole("link", { name: "Download for Windows" }).getAttribute("href")).toBe("/#download");
+    expect(screen.getByRole("link", { name: "Download" }).getAttribute("href")).toBe("/#download");
+    expect(screen.getByRole("link", { name: "Download for Windows" }).getAttribute("href")).toBe(product.checkoutUrl);
   });
 });

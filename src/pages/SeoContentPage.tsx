@@ -8,7 +8,7 @@ import SeoHead from "@/components/SeoHead";
 import { seoPagesByRoute } from "@/content/seoPages";
 import { absoluteUrl } from "@/config/product";
 import { trackEvent } from "@/lib/analytics";
-import { breadcrumbSchema, faqSchema } from "@/lib/seo";
+import { breadcrumbSchema, faqSchema, contentPageSchema } from "@/lib/seo";
 
 
 const SeoContentPage = () => {
@@ -72,6 +72,7 @@ const SeoContentPage = () => {
         schema={{
           "@context": "https://schema.org",
           "@graph": [
+            ...contentPageSchema(page),
             breadcrumbSchema([
               { name: "Home" },
               { name: page.h1, route: page.route },
