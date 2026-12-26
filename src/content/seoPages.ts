@@ -1601,6 +1601,158 @@ seoPages.push({
   ],
 });
 
+seoPages.push({
+  route: "use-cases/separate-receipt-photos",
+  kind: "use-case",
+  topic: "photos",
+  title: "Sort Receipt Photos from a Camera Roll on Windows",
+  "h1": "Separate receipt photos from personal pictures on Windows",
+  description: "Use Galoria to sort receipt pictures from a mixed phone import on Windows. Review purchases, spot missed photos and keep family pictures out of expense folders.",
+  eyebrow: "Camera roll cleanup",
+  updatedAt: "2026-12-26",
+  directAnswer: "Galoria can suggest which pictures in a local Windows folder belong in Receipts & Invoices. Review the images before moving them, especially if you plan to share the folder with someone handling expenses. Choose a receipt scanner if you also need a spreadsheet of merchants and totals.",
+  problemTitle: "How do you find the missing receipt after a trip?",
+  problem: [
+    "A hotel bill, a restaurant menu and a photo of friends at dinner can all have consecutive camera filenames. Sorting by date gets you to the right evening. It still leaves you opening each picture to find the bill.",
+    "Start with a short list of the purchases you need to document. A restaurant bill and a card slip can describe one meal, while a menu can show prices without recording any purchase. Use that list to check both the suggested receipts and the pictures left behind."
+  ],
+  steps: [
+    "Copy one trip from your phone to a backed-up local folder on Windows 10 or 11. Keep the original import separate from the folder you will share.",
+    "Select the working folder in Galoria. Inspect the images proposed for Receipts & Invoices. Check the store name, date and legibility yourself.",
+    "Choose Keep for personal purchases and unrelated images. Check the photos taken immediately before and after each purchase for a second page or a clearer shot.",
+    "Approve Move for the selected pictures. Open Image Organizer Output inside the working folder and compare the receipt images with your list. Copy only the reviewed files into your expense submission."
+  ],
+  examples: [
+    {
+      title: "Two pictures for one dinner",
+      before: "IMG_6071.jpg shows the itemized bill. IMG_6072.jpg shows the signed tip slip.",
+      after: "Keep both pictures together when you need both. Count the dinner once on your checklist."
+    },
+    {
+      title: "A personal order in the same batch",
+      before: "A screenshot of a gift order appears among work receipts.",
+      after: "Choose Keep even if the category looks correct. Check the final selection for personal orders before sharing."
+    }
+  ],
+  comparison: {
+    title: "Which tool fits your expense workflow?",
+    summary: "Decide whether you need pictures to attach or figures to import.",
+    rows: [
+      {
+        option: "Galoria",
+        bestFor: "Picking receipt images out of a mixed folder locally.",
+        tradeoff: "You confirm which costs belong in the report."
+      },
+      {
+        option: "File Explorer",
+        bestFor: "A single purchase with a known capture time.",
+        tradeoff: "You look through neighboring frames by hand."
+      },
+      {
+        option: "Expense software with OCR",
+        bestFor: "Reading amounts into report fields.",
+        tradeoff: "Check recognition and supported export formats before committing."
+      }
+    ]
+  },
+  faqs: [
+    {
+      question: "Does Galoria upload my camera roll for analysis?",
+      answer: "Image analysis runs on your PC. Download, activation and periodic license checks require internet access. Use a local folder outside cloud sync if you want to avoid automatic uploads by other apps."
+    },
+    {
+      question: "Can Galoria sort the PDF invoice in my email too?",
+      answer: "Its sorting plan covers images such as JPG and PNG. Save an attached PDF separately with your paperwork."
+    },
+    {
+      question: "How can I tell if it missed a receipt?",
+      answer: "Check each unmatched purchase against the original camera sequence. Glare, folds and tight crops can hide printed details. Open the original before deciding to retake the picture."
+    }
+  ],
+  related: [
+    "blog/ai-photo-organizer-classification-test",
+    "organize-screenshots-automatically",
+    "offline-ai-photo-organizer",
+    "docs/supported-file-types"
+  ]
+});
+
+seoPages.push({
+  route: "use-cases/sort-memes-from-photos",
+  kind: "use-case",
+  topic: "photos",
+  title: "Windows Meme Organizer for Mixed Photo Folders",
+  "h1": "Separate saved memes from personal photos on your PC",
+  description: "Sort reaction images and shared graphics out of a mixed photo folder with Galoria for Windows. Keep captioned family pictures and check ambiguous screenshots.",
+  eyebrow: "Shared pictures and downloads",
+  updatedAt: "2026-12-26",
+  directAnswer: "Galoria suggests a Memes / Social folder for reaction images and shared graphics on Windows 10 and 11. It works on pictures saved to your PC. You can review the proposed moves and leave personal photos where they are with Keep.",
+  problemTitle: "What should stay in the family album?",
+  problem: [
+    "A chat download can contain a birthday photo, a joke about the party and a copy of the same photo with a caption. All three may arrive as JPG files on the same afternoon. Decide whether the picture records something you want to remember or is something you saved to send again.",
+    "Use a simple tie-breaker for edited photos. If the only picture you have of the birthday cake has a joke printed across it, keep that frame with the birthday. A generic reaction picture that you reuse in chats belongs with your other replies."
+  ],
+  steps: [
+    "Save a small batch of images from a chat or browser to a local Windows folder. Keep a backup, especially if this is your only copy of a conversation export.",
+    "Open the folder in Galoria and review the suggested Memes / Social group. Check for people you know, original drawings and event photos with text overlays.",
+    "Inspect Screenshots as well. A saved joke with a visible status bar may resemble a screen capture. Choose Keep for uncertain items and sort them manually later.",
+    "Approve Move for the reaction pictures you want to collect. Look in Image Organizer Output inside your selected folder. Pin the resulting meme folder in File Explorer for quick access when replying."
+  ],
+  examples: [
+    {
+      title: "A joke in two formats",
+      before: "A friend sent a cropped image and a screen capture of the same post with comments.",
+      after: "Move the reusable image if the preview fits. Keep the full screenshot if the conversation explains the joke."
+    },
+    {
+      title: "A custom birthday card",
+      before: "A family portrait has bold text above and below the faces.",
+      after: "Check the thumbnail against nearby party pictures. Keep the card with the event even if the layout looks like a meme."
+    }
+  ],
+  comparison: {
+    title: "Do you want a folder or a searchable collection?",
+    summary: "How you plan to find a joke again determines which software to use.",
+    rows: [
+      {
+        option: "Galoria",
+        bestFor: "Separating shared images from camera photos in batches.",
+        tradeoff: "You decide which personal pictures also count as reactions."
+      },
+      {
+        option: "A tagging catalog",
+        bestFor: "Looking up several moods or characters for one image.",
+        tradeoff: "Someone has to maintain the tags."
+      },
+      {
+        option: "A chat favorites list",
+        bestFor: "Reusing a few replies inside one conversation app.",
+        tradeoff: "Favorites can be hard to browse alongside images from other apps."
+      }
+    ]
+  },
+  faqs: [
+    {
+      question: "Can it read my chat history?",
+      answer: "Select a folder of saved image files. The surrounding conversation stays in your chat app, so check it yourself when context matters."
+    },
+    {
+      question: "Can it separate memes by the words in the joke?",
+      answer: "Galoria uses signals such as filenames, dimensions and sometimes a locally generated caption. For exact punchline searches, add your own tags in a catalog."
+    },
+    {
+      question: "What about animated reactions?",
+      answer: "GIF is a recognized image format, though decoding can vary. Review GIFs individually. Leave video clips such as MP4 files in a separate collection."
+    }
+  ],
+  related: [
+    "automatic-photo-sorting",
+    "organize-screenshots-automatically",
+    "photo-organizer-vs-manual",
+    "docs/how-it-works"
+  ]
+});
+
 export const seoPagesByRoute = Object.fromEntries(
   seoPages.map((page) => [page.route, page]),
 ) as Record<string, SeoPage>;

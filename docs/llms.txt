@@ -30,6 +30,8 @@
 - [Which Windows Photo Organizer Fits Your Library?](https://galoriaai.com/alternatives/): Compare Microsoft Photos, digiKam and Galoria for Windows. Choose between manual filing, a searchable local catalog and reviewed moves into ordinary folders.
 - [Galoria vs digiKam: Which Photo Workflow Fits?](https://galoriaai.com/alternatives/digikam/): Choose between Galoria folder-move previews and digiKam collection management. Compare local AI, albums, editing, formats, setup, price, and recovery.
 - [Galoria vs Microsoft Photos for Windows Folders](https://galoriaai.com/alternatives/microsoft-photos/): Microsoft Photos can browse and manually move pictures. Compare its Windows and Copilot+ features with Galoria's reviewed folder proposals before buying.
+- [Separate receipt photos from personal pictures on Windows](https://galoriaai.com/use-cases/separate-receipt-photos/): Use Galoria to sort receipt pictures from a mixed phone import on Windows. Review purchases, spot missed photos and keep family pictures out of expense folders.
+- [Separate saved memes from personal photos on your PC](https://galoriaai.com/use-cases/sort-memes-from-photos/): Sort reaction images and shared graphics out of a mixed photo folder with Galoria for Windows. Keep captioned family pictures and check ambiguous screenshots.
 
 ## Product evidence
 
