@@ -18,6 +18,8 @@
 
 ## Core pages
 
+- [Free Photo Organizer](https://galoriaai.com/free-photo-organizer/): Preview photo folders by modified date, filename or image format. Flag likely screenshots by name and export a sorting plan locally in your browser. The free browser planner exports JSON only. The paid Galoria app can move approved files on Windows.
+
 - [Local AI Photo Organizer for Windows](https://galoriaai.com/ai-photo-organizer/): Sort photos, screenshots and receipts locally on Windows 10 or 11. See where Galoria moves originals, inspect real output folders and check the $14.99 price.
 - [Photo Organizer for Windows](https://galoriaai.com/photo-organizer-windows/): Compare Galoria, Microsoft Photos, digiKam, and Google Photos for mixed folders, family collections, people search, duplicates, and cost.
 - [Automatic Photo Organizer](https://galoriaai.com/automatic-photo-organizer/): Organize photos into ordinary Windows folders with Galoria. Review physical file moves, understand what happens to originals, and compare folders with catalogs.

@@ -41,6 +41,16 @@ const Index = () => {
       <HeroSection />
       <ProblemSection />
       <ProductNarrativeSection />
+      <section aria-label="Free Photo Organizer" className="mx-auto max-w-5xl px-4 py-6">
+        <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-border bg-card p-6">
+          <div>
+            <h2 className="text-xl font-bold">Free Photo Organizer</h2>
+            <p className="text-sm text-muted-foreground">Flag likely screenshots by name and preview photo folders by date or format. No uploads or moves.</p>
+            <p className="mt-2 break-all font-mono text-sm">Screenshot_042.png → Screenshots/2025/02/Screenshot_042.png</p>
+          </div>
+          <a href="/free-photo-organizer/" className="rounded-lg bg-gradient-primary px-5 py-3 font-semibold text-primary-foreground">Try the free photo organizer →</a>
+        </div>
+      </section>
       <FeaturesSection />
       <HowItWorksSection />
       <SupportedFileTypes />

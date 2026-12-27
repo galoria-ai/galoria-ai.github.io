@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Free Photo Organizer | Galoria AI</title>
+  <meta name="description" content="Preview photo folders by modified date, filename or image format. Flag likely screenshots by name and export a sorting plan locally in your browser.">
+  <link rel="canonical" href="https://galoriaai.com/free-photo-organizer/">
+  <link rel="icon" href="/icon-192.png">
+  <link rel="stylesheet" href="/free-photo-organizer/style.css">
+  <meta property="og:title" content="Free Photo Organizer | Galoria AI">
+  <meta property="og:description" content="Preview photo folders by modified date, filename or image format. Flag likely screenshots by name and export a sorting plan locally in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://galoriaai.com/free-photo-organizer/">
+  <meta property="og:image" content="https://galoriaai.com/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Free Photo Organizer",
+  "url": "https://galoriaai.com/free-photo-organizer/",
+  "description": "Preview photo folders by modified date, filename or image format. Flag likely screenshots by name and export a sorting plan locally in your browser.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web browser",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Galoria AI",
+    "url": "https://galoriaai.com/"
+  }
+}
+  </script>
+  <script type="module" src="/free-photo-organizer/planner.js"></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main">
+      <a class="brand" href="/"><img src="/icon-192.png" width="32" height="32" alt="">Galoria AI</a>
+      <a href="/tools/">All tools</a>
+      <a class="primary" href="/#download">Buy Galoria</a>
+    </nav>
+  </header>
+  <main>
+    <div class="intro">
+      <span class="tag">Free browser tool</span>
+      <h1>Free photo <span>organizer</span></h1>
+      <p>Sort a camera roll by month and give screenshots their own folder.</p>
+    </div>
+    <section id="drop" aria-label="Choose files">
+      <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+        <path d="M3 18V6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M12 17v-7m-3 3 3-3 3 3"/>
+      </svg>
+      <h2>Drop photos or folders here</h2>
+      <div class="actions">
+        <input type="file" id="files" accept="image/*,.heic,.heif,.raw,.dng,.arw,.cr2,.cr3,.nef,.raf,.orf,.rw2,.srw" multiple hidden>
+        <input type="file" id="folder" webkitdirectory multiple hidden>
+        <button class="primary" id="choose">Choose photos</button>
+        <button id="directory">Choose folder</button>
+        <button class="link" id="sample">Try sample photos</button>
+      </div>
+      <small>Only file metadata is used in this tab. No uploads or file changes. Each selection replaces the last.</small>
+      <noscript>Enable JavaScript to preview a folder plan.</noscript>
+    </section>
+    <p role="status" id="status"></p>
+    <section class="panel" aria-labelledby="preview">
+      <div class="bar">
+        <div>
+          <span id="source" class="tag">Sample files</span>
+          <h2 id="preview">Folder preview</h2>
+        </div>
+        <div class="actions">
+          <button id="clear">Clear</button>
+          <button id="export" class="primary">Export JSON plan ↓</button>
+        </div>
+      </div>
+      <div class="rules">
+        <label>Group by
+          <select id="group"><option value="month">Year / month</option><option value="year">Year</option><option value="initial">First letter or digit</option><option value="extension">Image format</option></select>
+        </label>
+        <label>Subfolders
+          <select id="sub"><option value="none">None</option><option value="month" selected>Year / month</option><option value="year">Year</option><option value="initial">First letter or digit</option><option value="extension">Image format</option></select>
+        </label>
+        <label>Likely screenshots
+          <select id="screenshots"><option value="separate">Separate folder</option><option value="keep">Use grouping</option></select>
+        </label>
+        <label>Send matches to<input id="target" value="Screenshots" maxlength="60" autocomplete="off" spellcheck="false"></label>
+      </div>
+      <small>Screenshot names can override the main folder. Dates use the file’s last modification, which can differ from when the photo was taken.</small>
+      <p id="summary" aria-live="polite"></p>
+      <div class="columns">
+        <div><h3>Before</h3><ul id="before"></ul></div>
+        <div><h3>After</h3><div id="after"></div></div>
+      </div>
+      <small>Expand folders to inspect the plan. Export saves a JSON list of original and proposed paths. Review duplicate destinations before moving files manually.</small>
+    </section>
+    <section class="upgrade">
+      <div>
+        <span class="tag">Paid Windows app</span>
+        <h2>Ready to move photos?</h2>
+        <p>Galoria AI analyzes images locally on Windows. Review suggested destinations, keep photos in place or approve moves into Image Organizer Output.</p>
+      </div>
+      <a class="primary" href="/#download">Buy Galoria for Windows →</a>
+    </section>
+    <section class="guide">
+      <h2>How does this free organizer work?</h2>
+      <p>Select photos or a folder. The planner recognizes common image extensions such as JPG, PNG, HEIC, WebP and DNG. It skips unsupported files. Try grouping by year and month, then by format. Filename grouping uses the first letter or digit.</p>
+      <h3>How are screenshots identified?</h3>
+      <p>Names such as Screenshot_042.png and Screen Shot 2024-05-12.png trigger a flag. Renamed screenshots may be missed and other images can match. Switch to Use grouping to keep them with other photos.</p>
+      <h3>What happens when I export?</h3>
+      <p>The browser saves a JSON plan with original and suggested paths. The free tool applies rules locally, reads no file contents and never moves, renames or deletes originals. Keep the export private because it contains filenames. Resolve duplicate paths before moving files manually. The desktop app creates its own suggestions.</p>
+      <p><a href="/tools/">Photo cleanup checklist</a> · <a href="/organize-screenshots-automatically/">Screenshot workflow</a> · <a href="/docs/privacy/">Privacy</a></p>
+    </section>
+  </main>
+</body>
+</html>
