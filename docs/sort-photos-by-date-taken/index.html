@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Sort Photos by Date Taken Online Free | Galoria</title>
+  <meta name="description" content="Sort JPEG photos into folders by EXIF date taken. See which images lack a capture date and download sorted copies as a ZIP without uploading your pictures.">
+  <link rel="canonical" href="https://galoriaai.com/sort-photos-by-date-taken/">
+  <link rel="icon" href="/icon-192.png">
+  <link rel="stylesheet" href="/free-photo-organizer/style.css">
+  <meta property="og:title" content="Sort Photos by Date Taken Online Free | Galoria">
+  <meta property="og:description" content="Sort JPEG photos into folders by EXIF date taken. See which images lack a capture date and download sorted copies as a ZIP without uploading your pictures.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://galoriaai.com/sort-photos-by-date-taken/">
+  <meta property="og:image" content="https://galoriaai.com/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Sort Photos by Date Taken",
+  "url": "https://galoriaai.com/sort-photos-by-date-taken/",
+  "description": "Sort JPEG photos into folders by EXIF date taken. See which images lack a capture date and download sorted copies as a ZIP without uploading your pictures.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web browser",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Galoria AI",
+    "url": "https://galoriaai.com/"
+  }
+}</script>
+  <script type="module" src="/sort-photos-by-date-taken/tool.js"></script>
+  <style>
+    [hidden] { display: none !important }
+    .scroll { max-height: 22rem; overflow: auto; margin: 1rem 0 }
+    table { width: 100%; border-collapse: collapse; text-align: left; font-size: .93rem; table-layout: fixed }
+    th, td { padding: .7rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere }
+    th { background: var(--card); position: sticky; top: 0 }
+    td:nth-child(2) { color: var(--blue) }
+    td:last-child { font-size: .85rem }
+    button:disabled { opacity: .65; cursor: default }
+    #status { overflow-wrap: anywhere }
+    @media(max-width: 600px) { th, td { font-size: .8rem; padding: .5rem .25rem } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main">
+      <a class="brand" href="/"><img src="/icon-192.png" width="32" height="32" alt="">Galoria AI</a>
+      <a href="/tools/">All tools</a>
+      <a class="primary" href="/#download">Buy Galoria</a>
+    </nav>
+  </header>
+  <main>
+    <div class="intro">
+      <span class="tag">Free browser tool</span>
+      <h1>Sort photos by <span>date taken</span></h1>
+      <p>Group JPEGs by the date your camera recorded. Download a ZIP of sorted copies.</p>
+    </div>
+    <section id="drop" aria-label="Choose files">
+      <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+        <path d="M3 18V6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M12 17v-7m-3 3 3-3 3 3"/>
+      </svg>
+      <h2>Drop JPEG photos here</h2>
+      <div class="actions">
+        <input type="file" id="files" accept=".jpg,.jpeg,.jpe" multiple hidden>
+        <input type="file" id="folder" webkitdirectory multiple hidden>
+        <button class="primary" id="choose">Choose photos</button>
+        <button id="directory">Choose folder</button>
+        <button class="link" id="sample">Try sample photos</button>
+      </div>
+      <small>Files stay on this device. Up to 500 files and 200 MiB per batch. Choosing a folder includes subfolders.</small>
+      <noscript>Enable JavaScript to preview the results.</noscript>
+    </section>
+    <section class="panel" aria-labelledby="preview">
+      <h2 id="preview">Photo folders</h2>
+      <form id="settings">
+        <div class="rules">
+          <label>Folder layout<select name="depth"><option value="7">Year / Month</option><option value="10">Year / Month / Day</option><option value="4">Year only</option></select></label>
+          <label>Missing EXIF date<select name="fallback"><option value="unknown">Unknown date folder</option><option value="modified">Use modified date</option></select></label>
+        </div>
+      </form>
+      <p id="status" role="status"></p>
+      <div class="scroll" tabindex="0" aria-label="Preview results">
+        <table><thead><tr><th>Original</th><th>ZIP path</th><th>Date source</th></tr></thead><tbody id="rows"></tbody></table>
+      </div>
+      <div class="actions">
+        <button class="primary" id="save" disabled>Prepare ZIP</button>
+        <a class="primary" id="download" download="sorted-photos.zip" hidden>Download ZIP</a>
+      </div>
+    </section>
+    <section class="upgrade">
+      <div><h2>Sorting by what&rsquo;s in the photo?</h2>
+      <p>Galoria analyzes photos locally on Windows 10 and 11. Review suggested folders for screenshots, receipts and camera photos, then move approved originals.</p></div>
+      <a class="primary" href="/#download">See Galoria for $14.99</a>
+    </section>
+    <section class="guide">
+      <h2>Direct answer: How do I sort photos by date taken?</h2>
+      <p>Choose JPEGs and check the date source in the preview. This tool reads the camera's DateTimeOriginal field in the first megabyte of each JPEG. It groups copies by the calendar date recorded by the camera. A different computer time zone won't move a midnight shot into the previous day.</p>
+      <h2>Step-by-step workflow</h2>
+      <p>Start with one camera import. Pick a year, month or day layout. Inspect the Unknown date group before exporting. Check the included count because the tool skips files without a JPG, JPEG or JPE extension. Click Prepare ZIP, then download and extract it to an empty folder.</p>
+      <h2>Use-case examples</h2>
+      <p>Two phones can both produce IMG_001.jpg. If the pictures land in the same month, the second copy gets a number in parentheses. A scanned family print may record the day you scanned it. Check those dates against your album before filing the photos.</p>
+      <h2>Frequently asked questions</h2>
+      <h3>Why is the capture date missing?</h3>
+      <p>Some messaging apps strip camera details. Damaged headers or unrecognized dates also go to Unknown date. If you choose modified dates instead, check the output carefully. Copying a file can change that date.</p>
+      <h3>Does the ZIP remove location data?</h3>
+      <p>No. The original image bytes, including any GPS metadata, stay intact in each copy. Check the files before sharing.</p>
+      <h2>Related guides</h2>
+      <p>For PNGs or HEIC files, try the <a href="/free-photo-organizer/">modified-date photo planner</a>. See <a href="/photo-organizer-windows/">how Windows photo organizers handle originals</a> or read the <a href="/docs/privacy/">privacy guide</a>.</p>
+    </section>
+  </main>
+</body>
+</html>

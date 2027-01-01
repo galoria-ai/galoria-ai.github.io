@@ -18,10 +18,11 @@
 
 ## Core pages
 
+- [Sort Photos by Date Taken](https://galoriaai.com/sort-photos-by-date-taken/): Group JPEG copies by EXIF capture date and download a ZIP.
 - [Free Photo Organizer](https://galoriaai.com/free-photo-organizer/): Preview photo folders by modified date, filename or image format. Flag likely screenshots by name and export a sorting plan locally in your browser. The free browser planner exports JSON only. The paid Galoria app can move approved files on Windows.
 
 - [Local AI Photo Organizer for Windows](https://galoriaai.com/ai-photo-organizer/): Sort photos, screenshots and receipts locally on Windows 10 or 11. See where Galoria moves originals, inspect real output folders and check the $14.99 price.
-- [Photo Organizer for Windows](https://galoriaai.com/photo-organizer-windows/): Compare Galoria, Microsoft Photos, digiKam, and Google Photos for mixed folders, family collections, people search, duplicates, and cost.
+- [Photo Organizer for Windows](https://galoriaai.com/photo-organizer-windows/): Compare Galoria, Microsoft Photos, digiKam and Google Photos. See which tools move originals, handle matching filenames or help you find faces.
 - [Automatic Photo Organizer](https://galoriaai.com/automatic-photo-organizer/): Organize photos into ordinary Windows folders with Galoria. Review physical file moves, understand what happens to originals, and compare folders with catalogs.
 - [Automatic Photo Sorting](https://galoriaai.com/automatic-photo-sorting/): Sort screenshots, exports, and mixed image folders automatically on Windows with local AI and a preview before any move happens.
 - [How to Sort a Mixed Pictures Folder on Windows](https://galoriaai.com/windows-photo-organizer/): Sort a copy of your Windows Pictures folder by image type. Check which originals move, where to find the output and how to keep project files in place.
